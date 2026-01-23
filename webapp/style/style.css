@@ -3,9 +3,9 @@ h1 {
 }
 
 h2 {
-    writing-mode: vertical-lr;
-    border-left: 5px solid #999;
-    text-transform: capitalize;
+    border-bottom: 1px solid grey;
+    border-left: 5px solid grey;
+    width: 100%;
 }
 
 h3 {
@@ -18,13 +18,47 @@ h3 {
     font-family: Arial, sans-serif;
 }
 
-.escola-div {
-    border-bottom: 2px solid #ccc; /* Linha para separar escolas */
-    padding-bottom: 20px;
-    margin-bottom: 20px;
-    
+.escola-div {    
     /* A MÁGICA ACONTECE AQUI */
     display: flex;       /* Ativa o modo flexível */
     flex-wrap: wrap;     /* Permite que os itens "quebrem" para a linha de baixo */
     gap: 20px;           /* Espaço entre as peças (horizontal e vertical) */
+}
+
+.peca-div {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    
+    /* Define um tamanho base, mas permite crescer se sobrar espaço */
+    flex: 1 1 200px; 
+    /* Explicação do flex:
+       1 (grow): Pode esticar para preencher buracos vazios
+       1 (shrink): Pode encolher se faltar espaço
+       200px (basis): Tamanho ideal mínimo. Se a tela for pequena, ele ajusta. */
+    
+    min-width: 150px; /* Segurança para não ficar muito espremido em celulares */
+    max-width: 300px; /* Opcional: para não ficarem largos demais em telas gigantes */
+}
+
+/* Título da Peça (H3) */
+.peca-div h3 {
+    margin-top: 0;
+    font-size: 1.1em;
+    color: #555;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+}
+
+/* A Lista de Variações (UL) */
+.peca-div ul {
+    list-style-type: none; /* Remove as bolinhas (bullet points) */
+    padding-left: 0;
+    margin: 0;
+}
+
+.peca-div li {
+    padding: 3px 0;
+    font-size: 0.9em;
 }
