@@ -6,14 +6,16 @@ h2 {
     border-bottom: 1px solid grey;
     border-left: 5px solid grey;
     width: 100%;
+    margin-bottom: 0px;
 }
 
 h3 {
     text-transform: capitalize;
+    margin-bottom: 5px;
 }
 
 .main-div {
-    max-width: 60%;
+    max-width: 90%;
     margin: 0 auto;
     font-family: Arial, sans-serif;
 }
@@ -22,23 +24,23 @@ h3 {
     /* A MÁGICA ACONTECE AQUI */
     display: flex;       /* Ativa o modo flexível */
     flex-wrap: wrap;     /* Permite que os itens "quebrem" para a linha de baixo */
-    gap: 20px;           /* Espaço entre as peças (horizontal e vertical) */
+    gap: 3px;           /* Espaço entre as peças (horizontal e vertical) */
 }
 
 .peca-div {
     background-color: #f9f9f9;
     border: 1px solid #ddd;
     border-radius: 8px;
-    padding: 15px;
+    padding: 5px;
     
     /* Define um tamanho base, mas permite crescer se sobrar espaço */
-    flex: 1 1 200px; 
+    flex: 1 1 70px; 
     /* Explicação do flex:
        1 (grow): Pode esticar para preencher buracos vazios
        1 (shrink): Pode encolher se faltar espaço
        200px (basis): Tamanho ideal mínimo. Se a tela for pequena, ele ajusta. */
     
-    min-width: 150px; /* Segurança para não ficar muito espremido em celulares */
+    min-width: 50px; /* Segurança para não ficar muito espremido em celulares */
     max-width: 300px; /* Opcional: para não ficarem largos demais em telas gigantes */
 }
 
@@ -48,7 +50,6 @@ h3 {
     font-size: 1.1em;
     color: #555;
     border-bottom: 1px solid #eee;
-    padding-bottom: 5px;
 }
 
 /* A Lista de Variações (UL) */
