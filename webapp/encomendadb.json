@@ -1,0 +1,828 @@
+[
+  {
+    "id_encomenda": 1999,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-21",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" },
+      { "peca": "moletom", "genero": "uni", "tamanho": "14" },
+      { "peca": "calça terb", "genero": "fem", "tamanho": "12" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1998,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-20",
+    "itens": [
+      { "peca": "short hel", "genero": "uni", "tamanho": "52" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "52" }
+    ]
+  },
+  {
+    "id_encomenda": 1997,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1996,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1995,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "16" }]
+  },
+  {
+    "id_encomenda": 1994,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-20",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "14" },
+      { "peca": "calça hel", "genero": "mas", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1993,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "short saia", "genero": "uni", "tamanho": "06" }]
+  },
+  {
+    "id_encomenda": 1991,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "calça terb", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1990,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1987,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" },
+      { "peca": "calça terb", "genero": "mas", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1986,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "short saia", "genero": "uni", "tamanho": "06" }]
+  },
+  {
+    "id_encomenda": 1984,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "moletom", "genero": "uni", "tamanho": "14" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1982,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "short hel", "genero": "uni", "tamanho": "12" },
+      { "peca": "blusa rec", "genero": "fem", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1981,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-19",
+    "itens": [{ "peca": "calça hel", "genero": "fem", "tamanho": "42" }]
+  },
+  {
+    "id_encomenda": 1980,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [{ "peca": "calça terb", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1979,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "10" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "12" },
+      { "peca": "calça hel", "genero": "mas", "tamanho": "10" },
+      { "peca": "blusa ed fis", "genero": "mas", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1978,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "short saia", "genero": "uni", "tamanho": "02" },
+      { "peca": "vestido ed inf", "genero": "uni", "tamanho": "04" }
+    ]
+  },
+  {
+    "id_encomenda": 1977,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "10" },
+      { "peca": "blusa ed fis", "genero": "fem", "tamanho": "06" }
+    ]
+  },
+  {
+    "id_encomenda": 1976,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "blusa ed fis", "genero": "uni", "tamanho": "04" },
+      { "peca": "blusa ed fis", "genero": "uni", "tamanho": "04" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "02" }
+    ]
+  },
+  {
+    "id_encomenda": 1975,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "short hel", "genero": "uni", "tamanho": "02" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1973,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1972,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "calça terb", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1971,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [
+      { "peca": "calça terb", "genero": "fem", "tamanho": "40" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "16" }
+    ]
+  },
+  {
+    "id_encomenda": 1970,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "short hel", "genero": "mas", "tamanho": "16" }]
+  },
+  {
+    "id_encomenda": 1969,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "ma" }]
+  },
+  {
+    "id_encomenda": 1968,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" }
+    ]
+  },
+  {
+    "id_encomenda": 1967,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "calça hel", "genero": "fem", "tamanho": "16" }]
+  },
+  {
+    "id_encomenda": 1966,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1965,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" },
+      { "peca": "calça terb", "genero": "fem", "tamanho": "14" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1964,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1963,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "calça hel", "genero": "fem", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1960,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-16",
+    "itens": [
+      { "peca": "calça hel", "genero": "mas", "tamanho": "42" },
+      { "peca": "blusa ed fis", "genero": "mas", "tamanho": "pa" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "ga" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "ga" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1958,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" },
+      { "peca": "calça terb", "genero": "fem", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1957,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1956,
+    "escola": "F. Saber",
+    "data_encomenda": "2026-01-15",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "02" }]
+  },
+  {
+    "id_encomenda": 1955,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-15",
+    "itens": [
+      { "peca": "calça terb", "genero": "fem", "tamanho": "16" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1953,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "calça hel", "genero": "mas", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1952,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-14",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "10" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1951,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1950,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "18" }]
+  },
+  {
+    "id_encomenda": 1948,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-20",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" },
+      { "peca": "calça terb", "genero": "fem", "tamanho": "14" },
+      { "peca": "blusa ed fis", "genero": "fem", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1947,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-20",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "10" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "08" }
+    ]
+  },
+  {
+    "id_encomenda": 1946,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-20",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "12" },
+      { "peca": "blusa ed fis", "genero": "fem", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1945,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1943,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [{ "peca": "calça terb", "genero": "mas", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1939,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "10" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1937,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-19",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1936,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [
+      { "peca": "calça terb", "genero": "uni", "tamanho": "pp" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "6" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "8" }
+    ]
+  },
+  {
+    "id_encomenda": 1935,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "short terb", "genero": "uni", "tamanho": "02" }]
+  },
+  {
+    "id_encomenda": 1934,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-17",
+    "itens": [
+      { "peca": "short hel", "genero": "fem", "tamanho": "10" },
+      { "peca": "blusa fund", "genero": "fem", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1933,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "04" }]
+  },
+  {
+    "id_encomenda": 1932,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-17",
+    "itens": [
+      { "peca": "blblusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "blusa ed fis", "genero": "mas", "tamanho": "16" }
+    ]
+  },
+  {
+    "id_encomenda": 1931,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-17",
+    "itens": [
+      { "peca": "moletom", "genero": "uni", "tamanho": "16" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1930,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "8" },
+      { "peca": "calça terb", "genero": "uni", "tamanho": "p" }
+    ]
+  },
+  {
+    "id_encomenda": 1929,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1928,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "calça hel", "genero": "mas", "tamanho": "42" }]
+  },
+  {
+    "id_encomenda": 1927,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [
+      { "peca": "calça hel", "genero": "mas", "tamanho": "16" },
+      { "peca": "calça terb", "genero": "mas", "tamanho": "16" }
+    ]
+  },
+  {
+    "id_encomenda": 1926,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-16",
+    "itens": [{ "peca": "calça terb", "genero": "fem", "tamanho": "40" }]
+  },
+  {
+    "id_encomenda": 1925,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-07",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1918,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-15",
+    "itens": [{ "peca": "calça hel", "genero": "fem", "tamanho": "16" }]
+  },
+  {
+    "id_encomenda": 1916,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1913,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-13",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "10" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1912,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1911,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "calça hel", "genero": "fem", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1909,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1905,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-12",
+    "itens": [{ "peca": "Short Hel", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1901,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-07",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1900,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-10",
+    "itens": [
+      { "peca": "blusa rec", "genero": "uni", "tamanho": "06" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "06" },
+      { "peca": "blusa ed fis", "genero": "fem", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1899,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-10",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "18" }]
+  },
+  {
+    "id_encomenda": 1898,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-10",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1896,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-09",
+    "itens": [
+      { "peca": "moletom", "genero": "uni", "tamanho": "02" },
+      { "peca": "moletom", "genero": "uni", "tamanho": "12" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "08" },
+      { "peca": "blusa ed fis", "genero": "fem", "tamanho": "10" }
+    ]
+  },
+  {
+    "id_encomenda": 1889,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-08",
+    "itens": [
+      { "peca": "short hel", "genero": "mas", "tamanho": "40" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "PA" }
+    ]
+  },
+  {
+    "id_encomenda": 1880,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-07",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "02" }]
+  },
+  {
+    "id_encomenda": 1877,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-07",
+    "itens": [{ "peca": "blusa inf", "genero": "uni", "tamanho": "04" }]
+  },
+  {
+    "id_encomenda": 1876,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-01",
+    "itens": [
+      { "peca": "blusa inf", "genero": "uni", "tamanho": "08" },
+      { "peca": "short terb", "genero": "uni", "tamanho": "06" }
+    ]
+  },
+  {
+    "id_encomenda": 1697,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-12",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1696,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-12",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "PA" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "PA" },
+      { "peca": "blusa ed fis", "genero": "mas", "tamanho": "MA" },
+      { "peca": "short hel", "genero": "mas", "tamanho": "40" }
+    ]
+  },
+  {
+    "id_encomenda": 1694,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-12",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1660,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-12",
+    "itens": [{ "peca": "short hel", "genero": "uni", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1075,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-22",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1074,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-22",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "PA" },
+      { "peca": "short hel", "genero": "fem", "tamanho": "40" }
+    ]
+  },
+  {
+    "id_encomenda": 1072,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-22",
+    "itens": [{ "peca": "calça terb", "genero": "uni", "tamanho": "pp" }]
+  },
+  {
+    "id_encomenda": 1071,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-22",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "14" }]
+  },
+  {
+    "id_encomenda": 1069,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-22",
+    "itens": [
+      { "peca": "calça hel", "genero": "uni", "tamanho": "06" },
+      { "peca": "calça hel", "genero": "uni", "tamanho": "06" }
+    ]
+  },
+  {
+    "id_encomenda": 1065,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-22",
+    "itens": [{ "peca": "calça hel", "genero": "mas", "tamanho": "06" }]
+  },
+  {
+    "id_encomenda": 1064,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-22",
+    "itens": [
+      { "peca": "blusa ed fis", "genero": "uni", "tamanho": "04" },
+      { "peca": "short hel", "genero": "uni", "tamanho": "04" }
+    ]
+  },
+  {
+    "id_encomenda": 1063,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-22",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "8" }]
+  },
+  {
+    "id_encomenda": 1062,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-22",
+    "itens": [
+      { "peca": "moletom", "genero": "uni", "tamanho": "16" },
+      { "peca": "moletom", "genero": "uni", "tamanho": "8" }
+    ]
+  },
+  {
+    "id_encomenda": 1061,
+    "escola": "F. Saber",
+    "data_encomenda": "2026-01-21",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "10" }]
+  },
+  {
+    "id_encomenda": 1035,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "blusa ed inf", "genero": "uni", "tamanho": "04" }]
+  },
+  {
+    "id_encomenda": 1034,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-20",
+    "itens": [{ "peca": "calça hel", "genero": "fem", "tamanho": "18" }]
+  },
+  {
+    "id_encomenda": 1033,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "short terb", "genero": "uni", "tamanho": "02" },
+      { "peca": "short terb", "genero": "uni", "tamanho": "02" }
+    ]
+  },
+  {
+    "id_encomenda": 1032,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "short ter", "genero": "uni", "tamanho": "04" },
+      { "peca": "blusa ed fis", "genero": "uni", "tamanho": "04" },
+      { "peca": "short saia terb", "genero": "uni", "tamanho": "pp" },
+      { "peca": "short saia terb", "genero": "uni", "tamanho": "2" },
+      { "peca": "blusa ed inf", "genero": "uni", "tamanho": "pp" },
+      { "peca": "blusa ed inf", "genero": "uni", "tamanho": "2" }
+    ]
+  },
+  {
+    "id_encomenda": 1031,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "moletom", "genero": "uni", "tamanho": "16" }
+    ]
+  },
+  {
+    "id_encomenda": 1030,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-19",
+    "itens": [{ "peca": "moletom", "genero": "uni", "tamanho": "PA" }]
+  },
+  {
+    "id_encomenda": 1024,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-15",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "calça terb", "genero": "fem", "tamanho": "16" },
+      { "peca": "calça terb", "genero": "fem", "tamanho": "16" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "14" },
+      { "peca": "blusa ed fis", "genero": "fem", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1023,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-15",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "ma" },
+      { "peca": "calça hel", "genero": "mas", "tamanho": "42" }
+    ]
+  },
+  {
+    "id_encomenda": 1022,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-15",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "gga" },
+      { "peca": "calça hel", "genero": "fem", "tamanho": "48" }
+    ]
+  },
+  {
+    "id_encomenda": 1018,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-14",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "16" },
+      { "peca": "blusa fund", "genero": "mas", "tamanho": "16" },
+      { "peca": "blusa ed fis", "genero": "mas", "tamanho": "16" },
+      { "peca": "calça hel", "genero": "mas", "tamanho": "14" },
+      { "peca": "calça terb", "genero": "mas", "tamanho": "14" }
+    ]
+  },
+  {
+    "id_encomenda": 1017,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-14",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "PA" }]
+  },
+  {
+    "id_encomenda": 1015,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-14",
+    "itens": [{ "peca": "vestido fund i", "genero": "fem", "tamanho": "16" }]
+  },
+  {
+    "id_encomenda": 1014,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-14",
+    "itens": [
+      { "peca": "moletom", "genero": "uni", "tamanho": "16" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "12" }
+    ]
+  },
+  {
+    "id_encomenda": 1013,
+    "escola": "Frei",
+    "data_encomenda": "2026-01-14",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1012,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-14",
+    "itens": [{ "peca": "blusa rec", "genero": "mas", "tamanho": "06" }]
+  },
+  {
+    "id_encomenda": 1011,
+    "escola": "M. Couto",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "blusa rec", "genero": "mas", "tamanho": "08" }]
+  },
+  {
+    "id_encomenda": 1009,
+    "escola": "Recanto S.",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "blusa fund", "genero": "uni", "tamanho": "12" }]
+  },
+  {
+    "id_encomenda": 1007,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-13",
+    "itens": [{ "peca": "vestido fund II", "genero": "fem", "tamanho": "16" }]
+  },
+  {
+    "id_encomenda": 1002,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-13",
+    "itens": [
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "GA" },
+      { "peca": "blusa fund", "genero": "uni", "tamanho": "GA" },
+      { "peca": "caclça terb", "genero": "mas", "tamanho": "46" },
+      { "peca": "calça hel", "genero": "mas", "tamanho": "44" }
+    ]
+  },
+  {
+    "id_encomenda": 2657,
+    "escola": "S. Bernardo",
+    "data_encomenda": "2026-01-07",
+    "itens": [{ "peca": "calça hel", "genero": "uni", "tamanho": "06" }]
+  }
+]
