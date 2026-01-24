@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Encomendas</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+            <h1>Gerenciamento de Encomendas</h1>
+            <a href="cadastro.html" style="text-decoration: none; background: #007bff; color: white; padding: 10px 20px; border-radius: 5px;">+ Nova Venda</a>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Pesquisar... (Digite '?' para ver os filtros avançados)">
+            <button class="help-btn" onclick="toggleHelp()">?</button>
+            
+            <div id="helpBox" class="help-box">
+                <h4>🔍 Filtros Avançados</h4>
+                <p>Use estes prefixos para filtrar:</p>
+                <ul>
+                    <li><span class="code-tag">id:</span> ID do pedido (ex: id:2026)</li>
+                    <li><span class="code-tag">escola:</span> Nome da escola</li>
+                    <li><span class="code-tag">resp:</span> Responsável</li>
+                    <li><span class="code-tag">tel:</span> Telefone (ex: tel:9999)</li>
+                    <li><span class="code-tag">comanda:</span> Nº da comanda</li>
+                    <li><span class="code-tag">status:</span> (Pendente, Entregue)</li>
+                </ul>
+                <small>Ex: <i>escola:Frei status:Pendente</i></small>
+            </div>
+        </div>
+
+        <div class="order-header" style="background: #343a40; color: white; border-radius: 8px; font-weight: bold;">
+            <div>ID</div>
+            <div>Escola</div>
+            <div>Responsável</div>
+            <div>Data</div>
+            <div>Pagamento</div>
+            <div>Status / Tempo</div>
+            <div>▼</div>
+        </div>
+
+        <div id="ordersList">
+            </div>
+
+        <div class="pagination">
+            <button class="btn-page" id="btnPrev" onclick="mudarPagina(-1)">Anterior</button>
+            <span id="pageInfo">Página 1 de 1</span>
+            <button class="btn-page" id="btnNext" onclick="mudarPagina(1)">Próxima</button>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

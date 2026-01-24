@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gry Confecções - Nova Encomenda</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f4f4f9; padding: 20px; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        
+        fieldset { border: 1px solid #ddd; padding: 15px; border-radius: 5px; margin-bottom: 20px; }
+        legend { font-weight: bold; color: #0056b3; padding: 0 5px; }
+        
+        .row { display: flex; gap: 15px; flex-wrap: wrap; margin-bottom: 15px; }
+        .col { flex: 1; min-width: 200px; }
+        
+        label { display: block; margin-bottom: 5px; font-weight: 500; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        
+        /* Estilo para listas dinâmicas (telefones, responsaveis) */
+        .dynamic-list { display: flex; flex-direction: column; gap: 5px; }
+        .input-group { display: flex; gap: 5px; }
+        .btn-small { padding: 5px 10px; cursor: pointer; border: none; border-radius: 4px; }
+        .btn-add { background: #28a745; color: white; font-weight: bold; }
+        .btn-remove { background: #dc3545; color: white; }
+
+        /* Estilo dos Itens */
+        .item-card { background: #f8f9fa; border-left: 5px solid #007bff; padding: 15px; margin-bottom: 10px; position: relative; }
+        .btn-del-item { position: absolute; top: 10px; right: 10px; background: transparent; color: red; border: none; cursor: pointer; font-size: 1.2em; }
+        
+        .btn-save { width: 100%; padding: 15px; background: #0056b3; color: white; border: none; font-size: 1.2em; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+        .btn-save:hover { background: #004494; }
+
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Registrar Encomenda</h1>
+        <form id="formEncomenda">
+            
+            <fieldset>
+                <legend>Dados do Pedido</legend>
+                <div class="row">
+                    <div class="col" style="max-width: 150px;">
+                        <label>ID Pedido:</label>
+                        <input type="text" id="id_pedido" required placeholder="Ex: 2026-001">
+                    </div>
+                    <div class="col">
+                        <label>Escola:</label>
+                        <select id="escola" required>
+                            <option value="">Selecione...</option>
+                            <option value="Frei">Frei</option>
+                            <option value="M. Couto">M. Couto</option>
+                            <option value="Recanto S.">Recanto S.</option>
+                            <option value="S. Bernardo">S. Bernardo</option>
+                        </select>
+                    </div>
+                    <div class="col">
+                        <label>Data Criação:</label>
+                        <input type="date" id="data_criacao" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <label>Responsáveis:</label>
+                        <div id="containerResponsaveis" class="dynamic-list">
+                            </div>
+                        <button type="button" class="btn-small btn-add" onclick="addResponsavel()" style="margin-top:5px">+ Add Responsável</button>
+                    </div>
+                    <div class="col">
+                        <label>Telefones Contato:</label>
+                        <div id="containerTelefones" class="dynamic-list">
+                            </div>
+                        <button type="button" class="btn-small btn-add" onclick="addTelefone()" style="margin-top:5px">+ Add Telefone</button>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Financeiro e Status</legend>
+                <div class="row">
+                    <div class="col" style="display: flex; align-items: center; gap: 10px;">
+                        <input type="checkbox" id="pago" style="width: 20px; height: 20px;" onchange="toggleComanda()">
+                        <label for="pago" style="margin:0">Pedido Pago?</label>
+                    </div>
+                    <div class="col hidden" id="divComanda">
+                        <label>Código da Comanda (4 dígitos):</label>
+                        <input type="text" id="comanda" maxlength="4" placeholder="Ex: 2845">
+                    </div>
+                    <div class="col">
+                        <label>Status do Pedido:</label>
+                        <select id="status_pedido">
+                            <option value="Pendente">Pendente</option>
+                            <option value="Entregue">Entregue</option>
+                            <option value="Cancelado">Cancelado</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <label>Datas de Contato com Cliente:</label>
+                        <div id="containerDatas" class="dynamic-list"></div>
+                        <button type="button" class="btn-small btn-add" onclick="addDataContato()" style="margin-top:5px">+ Registrar Contato</button>
+                    </div>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Itens da Encomenda</legend>
+                <div id="listaItens"></div>
+                <button type="button" class="btn-save" style="background:#28a745; margin-bottom: 20px;" onclick="adicionarItem()">+ Adicionar Peça</button>
+            </fieldset>
+
+            <button type="submit" class="btn-save">SALVAR ENCOMENDA</button>
+        </form>
+    </div>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>
