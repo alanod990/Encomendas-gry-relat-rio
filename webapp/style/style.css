@@ -34,13 +34,13 @@ h3 {
     padding: 5px;
     
     /* Define um tamanho base, mas permite crescer se sobrar espaço */
-    flex: 1 1 70px; 
+    flex: 1 1 150px; 
     /* Explicação do flex:
        1 (grow): Pode esticar para preencher buracos vazios
        1 (shrink): Pode encolher se faltar espaço
        200px (basis): Tamanho ideal mínimo. Se a tela for pequena, ele ajusta. */
     
-    min-width: 50px; /* Segurança para não ficar muito espremido em celulares */
+    min-width: 120px; /* Segurança para não ficar muito espremido em celulares */
     max-width: 300px; /* Opcional: para não ficarem largos demais em telas gigantes */
 }
 

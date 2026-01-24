@@ -1,0 +1,148 @@
+h1 {
+    text-align: center;
+}
+
+h2 {
+    border-bottom: 1px solid grey;
+    border-left: 5px solid grey;
+    width: 100%;
+    margin-bottom: 0px;
+}
+
+h3 {
+    text-transform: capitalize;
+    margin-bottom: 5px;
+}
+
+.main-div {
+    max-width: 90%;
+    margin: 0 auto;
+    font-family: Arial, sans-serif;
+}
+
+.escola-div {    
+    /* A MÁGICA ACONTECE AQUI */
+    display: flex;       /* Ativa o modo flexível */
+    flex-wrap: wrap;     /* Permite que os itens "quebrem" para a linha de baixo */
+    gap: 3px;           /* Espaço entre as peças (horizontal e vertical) */
+}
+
+.peca-div {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 5px;
+    
+    /* Define um tamanho base, mas permite crescer se sobrar espaço */
+    flex: 1 1 150px; 
+    /* Explicação do flex:
+       1 (grow): Pode esticar para preencher buracos vazios
+       1 (shrink): Pode encolher se faltar espaço
+       200px (basis): Tamanho ideal mínimo. Se a tela for pequena, ele ajusta. */
+    
+    min-width: 120px; /* Segurança para não ficar muito espremido em celulares */
+    max-width: 300px; /* Opcional: para não ficarem largos demais em telas gigantes */
+}
+
+/* Título da Peça (H3) */
+.peca-div h3 {
+    margin-top: 0;
+    font-size: 1.1em;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+/* A Lista de Variações (UL) */
+.peca-div ul {
+    list-style-type: none; /* Remove as bolinhas (bullet points) */
+    padding-left: 0;
+    margin: 0;
+}
+
+.peca-div li {
+    padding: 3px 0;
+    font-size: 0.9em;
+}
+
+/* Adições do gemini a partir daqui */
+
+/* --- Melhorias Visuais Gerais --- */
+.total-badge {
+    font-size: 0.8em;
+    color: #fff;
+    background-color: #666;
+    padding: 2px 6px;
+    border-radius: 10px;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+/* --- Estilos da Tabela --- */
+.tabela-variacoes {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+.tabela-variacoes th {
+    background-color: #eee;
+    padding: 4px;
+    border: 1px solid #ccc;
+    font-size: 0.85em;
+    text-transform: uppercase;
+}
+
+.tabela-variacoes td {
+    border: 1px solid #ccc;
+    padding: 4px;
+    text-align: center;
+}
+
+/* Coluna de Gênero Vertical */
+.coluna-genero {
+    writing-mode: vertical-lr; /* Texto em pé */
+    transform: rotate(180deg); /* Gira para ficar legível de baixo pra cima (opcional) */
+    background-color: #f4f4f4;
+    font-weight: bold;
+    font-size: 0.8em;
+    width: 25px;
+    vertical-align: middle;
+}
+
+.coluna-qtd {
+    font-weight: bold;
+}
+
+/* --- Ajuste nos Cards para a Tabela Caber --- */
+.peca-div {
+    /* Aumentei um pouco a largura mínima para a tabela não quebrar feio */
+    flex: 1 1 180px; 
+    min-width: 140px; 
+    padding: 10px;
+}
+
+/* --- CONFIGURAÇÃO DE IMPRESSÃO (O Segredo!) --- */
+@media print {
+    /* Evita que o navegador corte um card (.peca-div) ao meio */
+    .peca-div {
+        break-inside: avoid;       /* Padrão moderno */
+        page-break-inside: avoid;  /* Padrão antigo (para garantia) */
+        
+        /* Opcional: Remove sombras e fundos para economizar tinta */
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+
+    /* Evita que o título da escola fique no fim da folha sozinho */
+    .escola-div h2 {
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+    
+    /* Remove margens desnecessárias do navegador */
+    body {
+        margin: 0;
+        padding: 10px;
+    }
+}

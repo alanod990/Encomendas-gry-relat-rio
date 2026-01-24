@@ -71,7 +71,7 @@ async function gerarRelatorioHierarquico() {
                 
                 // LOOP 3: Variações (Tamanhos) dentro da Peça
                 const variacoesDaPeca = pecasDaEscola[nomePeca]; // Pega o conteúdo da pasta
-                const variacoesOrdenadas = Object.keys(variacoesDaPeca).sort();
+                const variacoesOrdenadas = Object.keys(variacoesDaPeca).sort(new Intl.Collator('pt-BR', { numeric: true }).compare);
                 
                 for (const variacao of variacoesOrdenadas) {
                     const qtd = variacoesDaPeca[variacao];
