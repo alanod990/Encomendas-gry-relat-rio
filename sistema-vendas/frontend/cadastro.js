@@ -1,209 +1,300 @@
-// --- INICIALIZAÇÃO ---
-document.addEventListener('DOMContentLoaded', () => {
-    // Define data de hoje como padrão
-    document.getElementById('data_criacao').valueAsDate = new Date();
-    
-    // Adiciona o primeiro campo de responsável e telefone por padrão
+// Variável global para saber se estamos editando
+let ID_EDICAO = null;
+
+document.addEventListener("DOMContentLoaded", async () => {
+  // Verifica se tem ID na URL (ex: cadastro.html?id=12345)
+  const params = new URLSearchParams(window.location.search);
+  ID_EDICAO = params.get("id");
+
+  if (ID_EDICAO) {
+    document.querySelector("h1").innerText = "✏️ Editar Encomenda";
+    document.querySelector(".btn-save").innerText = "🔄 ATUALIZAR PEDIDO";
+    document.querySelector(".btn-save").style.backgroundColor = "#ffc107";
+    document.querySelector(".btn-save").style.color = "#000";
+    await carregarDadosParaEdicao(ID_EDICAO);
+  } else {
+    // Modo Cadastro Normal
+    document.getElementById("data_criacao").valueAsDate = new Date();
     addResponsavel();
     addTelefone();
+    adicionarItem(); // Item vazio inicial
+  }
 });
 
-// --- FUNÇÕES DE CAMPOS DINÂMICOS ---
+// --- CARREGAR DADOS (MODO EDIÇÃO) ---
+async function carregarDadosParaEdicao(id) {
+  try {
+    const res = await fetch(`http://localhost:3000/api/vendas/${id}`);
+    const venda = await res.json();
 
-function criarInputDinamico(containerId, placeholder, type = 'text', maskFunction = null) {
-    const container = document.getElementById(containerId);
-    const div = document.createElement('div');
-    div.classList.add('input-group');
-    
-    const input = document.createElement('input');
-    input.type = type;
-    input.placeholder = placeholder;
-    input.required = true; // Obrigatório ter pelo menos 1 preenchido se não for removido
-    
-    if (maskFunction) {
-        input.addEventListener('input', (e) => maskFunction(e.target));
-        input.addEventListener('blur', (e) => maskFunction(e.target, true)); // Validação final ao sair
+    // 1. Campos Simples
+    document.getElementById("id_pedido").value = venda.id_pedido;
+    document.getElementById("escola").value = venda.escola || "";
+    // Formatar data para o input (YYYY-MM-DD)
+    if (venda.data_criacao)
+      document.getElementById("data_criacao").value =
+        venda.data_criacao.split("T")[0];
+
+    document.getElementById("status_pedido").value = venda.status_pedido;
+
+    document.getElementById("pago").checked = venda.pago;
+    if (venda.pago) {
+      toggleComanda(); // Mostra o campo
+      document.getElementById("comanda").value = venda.comanda || "";
     }
 
-    const btnRem = document.createElement('button');
-    btnRem.type = 'button';
-    btnRem.innerText = 'X';
-    btnRem.classList.add('btn-small', 'btn-remove');
-    btnRem.onclick = () => {
-        // Só remove se tiver mais de um campo, para não ficar vazio
-        if (container.children.length > 1) div.remove();
-        else input.value = ''; // Se for o último, só limpa
-    };
+    // 2. Listas Dinâmicas (Limpar e Recriar)
 
-    div.appendChild(input);
-    div.appendChild(btnRem);
-    container.appendChild(div);
-}
+    // Responsáveis
+    document.getElementById("containerResponsaveis").innerHTML = "";
+    venda.responsaveis.forEach((resp) => {
+      addResponsavel(resp); // Passamos o valor para a função criar já preenchido
+    });
+    if (venda.responsaveis.length === 0) addResponsavel();
 
-function addResponsavel() {
-    criarInputDinamico('containerResponsaveis', 'Nome do Responsável');
-}
+    // Telefones
+    document.getElementById("containerTelefones").innerHTML = "";
+    venda.telefones.forEach((tel) => {
+      addTelefone(tel);
+    });
+    if (venda.telefones.length === 0) addTelefone();
 
-function addTelefone() {
-    criarInputDinamico('containerTelefones', '(85) 9.XXXX-XXXX', 'tel', mascaraTelefone);
-}
-
-function addDataContato() {
-    criarInputDinamico('containerDatas', '', 'date');
-}
-
-// --- MÁSCARA E VALIDAÇÃO DE TELEFONE ---
-function mascaraTelefone(input, isBlur = false) {
-    let value = input.value.replace(/\D/g, ''); // Remove tudo que não é número
-
-    // Validação básica ao sair do campo (Blur)
-    if (isBlur) {
-        if (value.length < 8) {
-            alert('Número de telefone parece inválido (muito curto).');
-            input.style.borderColor = 'red';
-            return;
-        } else {
-            input.style.borderColor = '#ccc';
-        }
+    // Datas Contato
+    document.getElementById("containerDatas").innerHTML = "";
+    if (venda.datas_contato && venda.datas_contato.length > 0) {
+      venda.datas_contato.forEach((data) => {
+        addDataContato(data.split("T")[0]);
+      });
     }
 
-    // Auto-complete DDD 85
-    // Se o usuário digitou 8 ou 9 números e o primeiro não é 0 (DDD), assume 85
-    if (value.length === 8 || (value.length === 9 && value[0] === '9')) {
-        value = '85' + value;
-    }
-
-    // Formatação (85) 9.XXXX-XXXX
-    if (value.length > 11) value = value.slice(0, 11); // Limita a 11 dígitos
-
-    let formatted = '';
-    if (value.length > 0) formatted = '(' + value.substring(0, 2);
-    if (value.length > 2) formatted += ') ' + value.substring(2, 3);
-    if (value.length > 3) formatted += '.' + value.substring(3, 7);
-    if (value.length > 7) formatted += '-' + value.substring(7, 11);
-
-    input.value = formatted;
+    // 3. Itens
+    document.getElementById("listaItens").innerHTML = "";
+    venda.itens.forEach((item) => {
+      adicionarItem(item); // Passamos o objeto item inteiro
+    });
+  } catch (erro) {
+    alert("Erro ao carregar venda: " + erro);
+  }
 }
 
-// --- CONTROLE DE COMANDA ---
-function toggleComanda() {
-    const isPago = document.getElementById('pago').checked;
-    const divComanda = document.getElementById('divComanda');
-    const inputComanda = document.getElementById('comanda');
-    
-    if (isPago) {
-        divComanda.classList.remove('hidden');
-        inputComanda.required = true;
-    } else {
-        divComanda.classList.add('hidden');
-        inputComanda.required = false;
-        inputComanda.value = '';
-    }
+// --- FUNÇÕES DE INTERFACE (ADAPTADAS PARA RECEBER VALOR) ---
+
+function criarInputDinamico(
+  containerId,
+  placeholder,
+  type = "text",
+  maskFunction = null,
+  valorInicial = "",
+) {
+  const container = document.getElementById(containerId);
+  const div = document.createElement("div");
+  div.classList.add("input-group");
+
+  const input = document.createElement("input");
+  input.type = type;
+  input.placeholder = placeholder;
+  input.value = valorInicial; // Preenche se vier do banco
+  input.required = false; // Flexibilizar para edição
+
+  if (maskFunction) {
+    input.addEventListener("input", (e) => maskFunction(e.target));
+    input.addEventListener("blur", (e) => maskFunction(e.target, true));
+  }
+
+  const btnRem = document.createElement("button");
+  btnRem.type = "button";
+  btnRem.innerText = "X";
+  btnRem.classList.add("btn-small", "btn-remove");
+  btnRem.onclick = () => div.remove();
+
+  div.appendChild(input);
+  div.appendChild(btnRem);
+  container.appendChild(div);
 }
 
-// --- ITENS DA ENCOMENDA ---
-function adicionarItem() {
-    const container = document.getElementById('listaItens');
-    const div = document.createElement('div');
-    div.classList.add('item-card');
+function addResponsavel(valor = "") {
+  criarInputDinamico(
+    "containerResponsaveis",
+    "Nome do Responsável",
+    "text",
+    null,
+    valor,
+  );
+}
 
-    div.innerHTML = `
+function addTelefone(valor = "") {
+  criarInputDinamico(
+    "containerTelefones",
+    "(85) 9.XXXX-XXXX",
+    "tel",
+    mascaraTelefone,
+    valor,
+  );
+}
+
+function addDataContato(valor = "") {
+  criarInputDinamico("containerDatas", "", "date", null, valor);
+}
+
+// --- ITENS (ADAPTADO) ---
+function adicionarItem(dados = null) {
+  const container = document.getElementById("listaItens");
+  const div = document.createElement("div");
+  div.classList.add("item-card");
+
+  // Se vier dados do banco, usa eles. Se não, string vazia.
+  const peca = dados ? dados.peca : "";
+  const genero = dados ? dados.genero : "uni";
+  const tamanho = dados ? dados.tamanho : "";
+  const qtd = dados ? dados.quantidade : 1;
+  const status = dados ? dados.status_producao : "Aguardando";
+  const obs = dados ? dados.observacoes : "";
+
+  div.innerHTML = `
         <button type="button" class="btn-del-item" onclick="this.parentElement.remove()">🗑</button>
         <div class="row">
             <div class="col">
                 <label>Peça:</label>
-                <input type="text" class="item-peca" required placeholder="Ex: Calça Helanca">
+                <input type="text" class="item-peca" value="${peca}" required placeholder="Ex: Calça Helanca">
             </div>
             <div class="col" style="max-width: 120px;">
                 <label>Gênero:</label>
                 <select class="item-genero">
-                    <option value="uni">Unissex</option>
-                    <option value="mas">Masc</option>
-                    <option value="fem">Fem</option>
+                    <option value="uni" ${genero === "uni" ? "selected" : ""}>Unissex</option>
+                    <option value="mas" ${genero === "mas" ? "selected" : ""}>Masc</option>
+                    <option value="fem" ${genero === "fem" ? "selected" : ""}>Fem</option>
                 </select>
             </div>
             <div class="col" style="max-width: 100px;">
                 <label>Tam:</label>
-                <input type="text" class="item-tamanho" required>
+                <input type="text" class="item-tamanho" value="${tamanho}" required>
             </div>
             <div class="col" style="max-width: 80px;">
                 <label>Qtd:</label>
-                <input type="number" class="item-qtd" value="1" required min="1">
+                <input type="number" class="item-qtd" value="${qtd}" required min="1">
             </div>
         </div>
         <div class="row">
             <div class="col">
                 <label>Status Produção:</label>
                 <select class="item-status" style="background:#fff3cd">
-                    <option value="Aguardando">⏳ Aguardando</option>
-                    <option value="Pronta">✅ Pronta</option>
+                    <option value="Aguardando" ${status === "Aguardando" ? "selected" : ""}>⏳ Aguardando</option>
+                    <option value="Pronta" ${status === "Pronta" ? "selected" : ""}>✅ Pronta</option>
                 </select>
             </div>
             <div class="col" style="flex: 2;">
                 <label>Observações / Ajustes:</label>
-                <input type="text" class="item-obs" placeholder="Ex: Fazer bainha mais curta...">
+                <input type="text" class="item-obs" value="${obs}" placeholder="Ex: Fazer bainha mais curta...">
             </div>
         </div>
     `;
-    container.appendChild(div);
+  container.appendChild(div);
 }
 
-// --- ENVIO DO FORMULÁRIO ---
-document.getElementById('formEncomenda').addEventListener('submit', async (e) => {
+// --- MÁSCARAS E AUXILIARES (IGUAIS AO ANTERIOR) ---
+function mascaraTelefone(input, isBlur = false) {
+  let value = input.value.replace(/\D/g, "");
+  if (isBlur && value.length > 0 && value.length < 8) {
+    input.style.borderColor = "red";
+    return;
+  }
+  input.style.borderColor = "#ccc";
+  if (value.length === 8 || (value.length === 9 && value[0] === "9"))
+    value = "85" + value;
+  if (value.length > 11) value = value.slice(0, 11);
+
+  let formatted = "";
+  if (value.length > 0) formatted = "(" + value.substring(0, 2);
+  if (value.length > 2) formatted += ") " + value.substring(2, 3);
+  if (value.length > 3) formatted += "." + value.substring(3, 7);
+  if (value.length > 7) formatted += "-" + value.substring(7, 11);
+  input.value = formatted;
+}
+
+function toggleComanda() {
+  const isPago = document.getElementById("pago").checked;
+  const divComanda = document.getElementById("divComanda");
+  if (isPago) divComanda.classList.remove("hidden");
+  else divComanda.classList.add("hidden");
+}
+
+// --- ENVIO DO FORMULÁRIO (INTELIGENTE) ---
+document
+  .getElementById("formEncomenda")
+  .addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    // Coleta listas dinâmicas
-    const responsaveis = Array.from(document.querySelectorAll('#containerResponsaveis input')).map(i => i.value).filter(v => v);
-    const telefones = Array.from(document.querySelectorAll('#containerTelefones input')).map(i => i.value).filter(v => v);
-    const datasContato = Array.from(document.querySelectorAll('#containerDatas input')).map(i => i.value).filter(v => v);
+    // Coleta dados (Igual ao anterior)
+    const responsaveis = Array.from(
+      document.querySelectorAll("#containerResponsaveis input"),
+    )
+      .map((i) => i.value)
+      .filter((v) => v);
+    const telefones = Array.from(
+      document.querySelectorAll("#containerTelefones input"),
+    )
+      .map((i) => i.value)
+      .filter((v) => v);
+    const datasContato = Array.from(
+      document.querySelectorAll("#containerDatas input"),
+    )
+      .map((i) => i.value)
+      .filter((v) => v);
 
-    // Coleta itens
     const itens = [];
-    document.querySelectorAll('.item-card').forEach(card => {
-        itens.push({
-            peca: card.querySelector('.item-peca').value,
-            genero: card.querySelector('.item-genero').value,
-            tamanho: card.querySelector('.item-tamanho').value,
-            quantidade: parseInt(card.querySelector('.item-qtd').value),
-            status_producao: card.querySelector('.item-status').value,
-            observacoes: card.querySelector('.item-obs').value
-        });
+    document.querySelectorAll(".item-card").forEach((card) => {
+      itens.push({
+        peca: card.querySelector(".item-peca").value,
+        genero: card.querySelector(".item-genero").value,
+        tamanho: card.querySelector(".item-tamanho").value,
+        quantidade: parseInt(card.querySelector(".item-qtd").value),
+        status_producao: card.querySelector(".item-status").value,
+        observacoes: card.querySelector(".item-obs").value,
+      });
     });
 
     if (itens.length === 0) {
-        alert('Adicione pelo menos uma peça ao pedido!');
-        return;
+      alert("Adicione pelo menos uma peça!");
+      return;
     }
 
-    // Monta Objeto Final
     const payload = {
-        id_pedido: document.getElementById('id_pedido').value,
-        escola: document.getElementById('escola').value,
-        data_criacao: document.getElementById('data_criacao').value,
-        responsaveis: responsaveis,
-        telefones: telefones,
-        pago: document.getElementById('pago').checked,
-        comanda: document.getElementById('comanda').value,
-        status_pedido: document.getElementById('status_pedido').value,
-        datas_contato: datasContato,
-        itens: itens
+      id_pedido: document.getElementById("id_pedido").value,
+      escola: document.getElementById("escola").value,
+      data_criacao: document.getElementById("data_criacao").value,
+      responsaveis: responsaveis,
+      telefones: telefones,
+      pago: document.getElementById("pago").checked,
+      comanda: document.getElementById("comanda").value,
+      status_pedido: document.getElementById("status_pedido").value,
+      datas_contato: datasContato,
+      itens: itens,
     };
 
-    try {
-        const res = await fetch('http://localhost:3000/api/vendas', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-        });
+    // --- DECISÃO: CRIAR OU ATUALIZAR? ---
+    let url = "http://localhost:3000/api/vendas";
+    let method = "POST";
 
-        if (res.ok) {
-            alert('✅ Encomenda salva com sucesso!');
-            location.reload(); // Limpa tudo para a próxima
-        } else {
-            const err = await res.json();
-            alert('❌ Erro: ' + err.error);
-        }
-    } catch (erro) {
-        alert('Erro de conexão: ' + erro.message);
+    if (ID_EDICAO) {
+      url = `http://localhost:3000/api/vendas/${ID_EDICAO}`;
+      method = "PUT"; // Método de atualização
     }
-});
+
+    try {
+      const res = await fetch(url, {
+        method: method,
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+
+      if (res.ok) {
+        alert(ID_EDICAO ? "✅ Pedido atualizado!" : "✅ Encomenda salva!");
+        window.location.href = "dashboard.html"; // Volta pro painel
+      } else {
+        const err = await res.json();
+        alert("❌ Erro: " + err.error);
+      }
+    } catch (erro) {
+      alert("Erro de conexão: " + erro.message);
+    }
+  });

@@ -57,5 +57,35 @@ app.get('/api/vendas', async (req, res) => {
         res.status(500).json({ error: 'Erro ao buscar vendas' });
     }
 });
+// 5. Rota para PEGAR UMA ÚNICA venda pelo ID (Para edição)
+app.get('/api/vendas/:id', async (req, res) => {
+    try {
+        const venda = await Encomenda.findById(req.params.id);
+        if (!venda) return res.status(404).json({ error: 'Venda não encontrada' });
+        res.json(venda);
+    } catch (error) {
+        res.status(500).json({ error: error.message });
+    }
+});
 
+// 6. Rota para ATUALIZAR (PUT)
+app.put('/api/vendas/:id', async (req, res) => {
+    try {
+        // new: true retorna o objeto atualizado, não o antigo
+        const vendaAtualizada = await Encomenda.findByIdAndUpdate(req.params.id, req.body, { new: true });
+        res.json(vendaAtualizada);
+    } catch (error) {
+        res.status(500).json({ error: 'Erro ao atualizar: ' + error.message });
+    }
+});
+
+// 7. Rota para DELETAR (DELETE)
+app.delete('/api/vendas/:id', async (req, res) => {
+    try {
+        await Encomenda.findByIdAndDelete(req.params.id);
+        res.json({ message: 'Venda deletada com sucesso!' });
+    } catch (error) {
+        res.status(500).json({ error: 'Erro ao deletar: ' + error.message });
+    }
+});
 app.listen(3000, () => console.log('Servidor rodando na porta 3000'));
