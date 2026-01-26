@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <title>Relatório de Corte - Gry Confecções</title>
-    <link rel="stylesheet" href="menu.css">      <link rel="stylesheet" href="relatorio.css"> </head>
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="relatorio.css">
+</head>
 <body>
     
     <div class="navbar">
@@ -13,8 +15,28 @@
     </div>
 
     <div class="container">
-        <h1 style="text-align: center; color: #333;">Relatório de Produção (Corte)</h1>
-        <p style="text-align: center; color: #666;">Apenas itens de pedidos pendentes/ativos.</p>
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #333; margin-bottom: 20px; padding-bottom: 10px;">
+            <h1 style="margin: 0; color: #333;">Relatório de Produção (Corte)</h1>
+            <div style="text-align: right;">
+                <small>Gerado em:</small><br>
+                <strong id="data-impressao" style="font-size: 1.2em;">--/--/----</strong>
+            </div>
+        </div>
+
+        <div id="box-prioridade" class="priority-box">
+            <div class="priority-header">
+                <h3>🔥 PEÇAS CRÍTICAS (ATRASADAS)</h3>
+                <label>
+                    Mostrar atrasos acima de 
+                    <input type="number" id="filtro-dias" value="7" min="1" style="width: 40px; padding: 2px;"> 
+                    dias
+                </label>
+            </div>
+            <div id="lista-prioridade" class="priority-list">
+                </div>
+        </div>
+
+        <p style="text-align: center; color: #666; margin-top:10px;">Apenas itens de pedidos pendentes/ativos.</p>
         
         <div id="relatorio-container"></div>
     </div>

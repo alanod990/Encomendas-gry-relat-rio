@@ -1,0 +1,7277 @@
+[{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d005"
+  },
+  "id_pedido": "1032",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short saia terb",
+      "genero": "fem",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "ok",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d006"
+      }
+    },
+    {
+      "peca": "short saia terb",
+      "genero": "fem",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "ok",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d007"
+      }
+    },
+    {
+      "peca": "blusa ed inf",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "ok",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d008"
+      }
+    },
+    {
+      "peca": "blusa ed inf",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "ok",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d009"
+      }
+    },
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d00a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Helena Braga"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "87143461"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d018"
+  },
+  "id_pedido": "1978",
+  "__v": 0,
+  "comanda": "2974",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d019"
+      }
+    },
+    {
+      "peca": "vestido ed inf",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "TROCA",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d01a"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Laura Brito"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988909876"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d020"
+  },
+  "id_pedido": "1937",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "comp 39 /// cintura 53",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d021"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "mas",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d022"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tatiana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988127974"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d028"
+  },
+  "id_pedido": "1986",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d029"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tamyres"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985047871"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d02d"
+  },
+  "id_pedido": "1993",
+  "__v": 0,
+  "comanda": "17",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d02e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Viviane Maia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996091615"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d032"
+  },
+  "id_pedido": "1068",
+  "__v": 0,
+  "comanda": "58",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "2 dedos no comprimento",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d033"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Maria Consuelo"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "97001324"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d037"
+  },
+  "id_pedido": "1985",
+  "__v": 0,
+  "comanda": "2999",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d038"
+      }
+    },
+    {
+      "peca": "vestido fund",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d039"
+      }
+    },
+    {
+      "peca": "vestido fund",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d03a"
+      }
+    },
+    {
+      "peca": "vestido fund",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d03b"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Fernanda"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "999284540"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d045"
+  },
+  "id_pedido": "1980",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d046"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Daniele Frota"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997193545"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d04a"
+  },
+  "id_pedido": "1991",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d04b"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Priscila Gonçalves"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988146922"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d04f"
+  },
+  "id_pedido": "1972",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d050"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Solania Evangelista"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992629071"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d054"
+  },
+  "id_pedido": "1936",
+  "__v": 0,
+  "comanda": "2963",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "p",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "85cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d055"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d056"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d057"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d058"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Maria das Dores"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996304006 // 988715483"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d062"
+  },
+  "id_pedido": "1984",
+  "__v": 0,
+  "comanda": "2991",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d063"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d064"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Rose"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "982121140"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d06a"
+  },
+  "id_pedido": "1935",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d06b"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Elaine"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988319363 // 88 996646866"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d06f"
+  },
+  "id_pedido": "1033",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d070"
+      }
+    },
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d071"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Liliane Amorim"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987443880"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d077"
+  },
+  "id_pedido": "1091",
+  "__v": 0,
+  "comanda": "91",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d078"
+      }
+    },
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d079"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "92cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d07a"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Fernandes Pontes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987682263"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d082"
+  },
+  "id_pedido": "1900",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d083"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d084"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Islania"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "989228815"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d08a"
+  },
+  "id_pedido": "1694",
+  "__v": 0,
+  "comanda": "2796",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d08b"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Antonio ???"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987474983"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d08f"
+  },
+  "id_pedido": "1896",
+  "__v": 0,
+  "comanda": "2751",
+  "data_criacao": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d090"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d091"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d092"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d093"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Letícia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997498118"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d09d"
+  },
+  "id_pedido": "1917",
+  "__v": 0,
+  "comanda": "2878",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d09e"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d09f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Marcelo Santiago"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988071149"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0a5"
+  },
+  "id_pedido": "1660",
+  "__v": 0,
+  "comanda": "2793",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0a6"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Nirrana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "984169068"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0aa"
+  },
+  "id_pedido": "1947",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0ab"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0ac"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Priscila"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996069515"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0b2"
+  },
+  "id_pedido": "1939",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0b3"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0b4"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Maria da Conceição"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981753039"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0ba"
+  },
+  "id_pedido": "1979",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0bb"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0bc"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0bd"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0be"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Efirgenia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986386489"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0c8"
+  },
+  "id_pedido": "1064",
+  "__v": 0,
+  "comanda": "53",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0c9"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0ca"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Darcy"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997215458"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0d0"
+  },
+  "id_pedido": "1976",
+  "__v": 0,
+  "comanda": "2971",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0d1"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0d2"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0d3"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Juliana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999060106"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0db"
+  },
+  "id_pedido": "1080",
+  "__v": 0,
+  "comanda": "73",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0dc"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0dd"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Anderson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992473625"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0e3"
+  },
+  "id_pedido": "1002",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "mas",
+      "tamanho": "GA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0e4"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "mas",
+      "tamanho": "GA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0e5"
+      }
+    },
+    {
+      "peca": "caclça terb",
+      "genero": "mas",
+      "tamanho": "46",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0e6"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "44",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0e7"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Juciene"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999613171"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0f1"
+  },
+  "id_pedido": "1081",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "70cm // afroxar 2 dedos no elástico",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0f2"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "70cm // afroxar 2 dedos no elástico",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0f3"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "aumentar comp 2cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0f4"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "aumentar comp 2cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d0f5"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Alisson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997934369"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d0ff"
+  },
+  "id_pedido": "1025",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d100"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d101"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ligia"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987568179"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d107"
+  },
+  "id_pedido": "1899",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d108"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Morgana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986218240"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d10c"
+  },
+  "id_pedido": "1998",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "52",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d10d"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "52",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d10e"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Welane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "96597251"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d114"
+  },
+  "id_pedido": "1975",
+  "__v": 0,
+  "comanda": "2967",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d115"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d116"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Deliane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997990158"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d11c"
+  },
+  "id_pedido": "1990",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d11d"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Andressa Mendes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997184228"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d121"
+  },
+  "id_pedido": "1905",
+  "__v": 0,
+  "comanda": "2780",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "Short Hel",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d122"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Arnaldo Moneles"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999492590"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d126"
+  },
+  "id_pedido": "1982",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d127"
+      }
+    },
+    {
+      "peca": "blusa rec",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d128"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Daniella"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "994526551"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d12e"
+  },
+  "id_pedido": "1880",
+  "__v": 0,
+  "comanda": "2658",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d12f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Inaê Mendes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988552320"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d133"
+  },
+  "id_pedido": "1001",
+  "__v": 0,
+  "comanda": "2813",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d134"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Emannuel ????"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987826348"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d138"
+  },
+  "id_pedido": "1011",
+  "__v": 0,
+  "comanda": "2841",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa rec",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d139"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Germana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988158296"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d13d"
+  },
+  "id_pedido": "1012",
+  "__v": 0,
+  "comanda": "2842",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa rec",
+      "genero": "mas",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d13e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Nivaldo"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "989021645"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d142"
+  },
+  "id_pedido": "1018",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d143"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d144"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d145"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d146"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d147"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ermenon Jean"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987885100"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d153"
+  },
+  "id_pedido": "1023",
+  "__v": 0,
+  "comanda": "2877",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d154"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "ma",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d155"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Alddenio Soares"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981618207 //999104244"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d15b"
+  },
+  "id_pedido": "1027",
+  "__v": 0,
+  "comanda": "2638",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "48",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "p/menina",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d15c"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "ga",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d15d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Priscila"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "981183905"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d163"
+  },
+  "id_pedido": "1690",
+  "__v": 0,
+  "comanda": "2790",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d164"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d165"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Erika Castro"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988875847"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d16b"
+  },
+  "id_pedido": "1696",
+  "__v": 0,
+  "comanda": "2798",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "98 cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d16c"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "MA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d16d"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d16e"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d16f"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d170"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Jane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988969345"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d17c"
+  },
+  "id_pedido": "1882",
+  "__v": 0,
+  "comanda": "2704",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d17d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Willamy"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "991418288"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d181"
+  },
+  "id_pedido": "1889",
+  "__v": 0,
+  "comanda": "2728",
+  "data_criacao": {
+    "$date": "2026-01-08T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d182"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d183"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Erica"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "982314154"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d189"
+  },
+  "id_pedido": "1908",
+  "__v": 0,
+  "comanda": "2787",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d18a"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Andreza"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981354511"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d18e"
+  },
+  "id_pedido": "1919",
+  "__v": 0,
+  "comanda": "2881",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d18f"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d190"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Jorgiane"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "989597227"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d196"
+  },
+  "id_pedido": "1927",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d197"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d198"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tiago Alencar"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999086809"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d19e"
+  },
+  "id_pedido": "1928",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d19f"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "98cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1a0"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Patricia Galrão"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999597285 // 97801302"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1a6"
+  },
+  "id_pedido": "1932",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1a7"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1a8"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Glediane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988840094"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1ae"
+  },
+  "id_pedido": "1938",
+  "__v": 0,
+  "comanda": "2969",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1af"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Josiana"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "96285253"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1b3"
+  },
+  "id_pedido": "1941",
+  "__v": 0,
+  "comanda": "2993",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1b4"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1b5"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1b6"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Analiana"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996265281"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1be"
+  },
+  "id_pedido": "1953",
+  "__v": 0,
+  "comanda": "2890",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1bf"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Francisca Rosiane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981700235"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1c3"
+  },
+  "id_pedido": "1960",
+  "__v": 0,
+  "comanda": "2908",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1c4"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "pa",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1c5"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "ga",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1c6"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "ga",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1c7"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1c8"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Marciana Soares"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986189796"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1d4"
+  },
+  "id_pedido": "1968",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "78cm com elástico",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1d5"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "78cm com elástico",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1d6"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1d7"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1d8"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Adriana Pessoa"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985536674"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1e2"
+  },
+  "id_pedido": "1970",
+  "__v": 0,
+  "comanda": "2945",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1e3"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987196814"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1e7"
+  },
+  "id_pedido": "1943",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1e8"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Prof Missilena"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987358023"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1ec"
+  },
+  "id_pedido": "1988",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1ed"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Debora"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987882632"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1f1"
+  },
+  "id_pedido": "1987",
+  "__v": 0,
+  "comanda": "2",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1f2"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1f3"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Gleyson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996958662"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d1f9"
+  },
+  "id_pedido": "1994",
+  "__v": 0,
+  "comanda": "18",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1fa"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d1fb"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Juliana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "984045902"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d201"
+  },
+  "id_pedido": "1949",
+  "__v": 0,
+  "comanda": "20",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "97cm // toda no elástico",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d202"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "99cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d203"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Jessica"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987736193"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d209"
+  },
+  "id_pedido": "1065",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d20a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Marta Lemos"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "98033230"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d20e"
+  },
+  "id_pedido": "1066",
+  "__v": 0,
+  "comanda": "55",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "44",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "104cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d20f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Rosangela"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985543896"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d213"
+  },
+  "id_pedido": "1077",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "50",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "98cm",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d214"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "XGA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d215"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Pedro Henrique"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992256729"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d21b"
+  },
+  "id_pedido": "1083",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d21c"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d21d"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d21e"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d21f"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d220"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Alisson Monte"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992490370"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d22c"
+  },
+  "id_pedido": "1084",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "comp 100",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d22d"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Jorge"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992822252"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d231"
+  },
+  "id_pedido": "1042",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d232"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d233"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "97493342"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c77fa4637a3eae0d239"
+  },
+  "id_pedido": "1088",
+  "__v": 0,
+  "comanda": "84",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "troca",
+      "_id": {
+        "$oid": "69777c77fa4637a3eae0d23a"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Francisco"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988263655"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d23e"
+  },
+  "id_pedido": "1089",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "85cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d23f"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "85cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d240"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ana Clara Sabina"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "998036076"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d246"
+  },
+  "id_pedido": "1092",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "bblusa ed fis",
+      "genero": "mas",
+      "tamanho": "MA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d247"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "48",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "97cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d248"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "MA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d249"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "44",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "M. Couto",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d24a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tamires Freitas"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "994154475"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d254"
+  },
+  "id_pedido": "1093",
+  "__v": 0,
+  "comanda": "95",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d255"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d256"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d257"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Rebeca França"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987519559"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d25f"
+  },
+  "id_pedido": "1003",
+  "__v": 0,
+  "comanda": "2817",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia hel",
+      "genero": "fem",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "cintura 71 comp 70",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d260"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Janaina"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997318046"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d264"
+  },
+  "id_pedido": "1006",
+  "__v": 0,
+  "comanda": "2824",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d265"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Marcia Camapelo"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996674350"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d269"
+  },
+  "id_pedido": "1007",
+  "__v": 0,
+  "comanda": "2827",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "vestido fund II",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d26a"
+      }
+    },
+    {
+      "peca": "short saia hel",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "afroxar elástico 87cm cintura",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d26b"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Kilvia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987063838"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d271"
+  },
+  "id_pedido": "1015",
+  "__v": 0,
+  "comanda": "2847",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "vestido fund i",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d272"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Joseleide"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988043721"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d276"
+  },
+  "id_pedido": "1020",
+  "__v": 0,
+  "comanda": "2865",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "107cm tirar 2cm da cintura",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d277"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Sônia Fiugueira"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "(84) 996066694"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d27b"
+  },
+  "id_pedido": "1022",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "48",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d27c"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "gga",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d27d"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996597251"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d283"
+  },
+  "id_pedido": "1024",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d284"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d285"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d286"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d287"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d288"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d289"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Odilio"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997739010 // 992014459"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d297"
+  },
+  "id_pedido": "1877",
+  "__v": 0,
+  "comanda": "2657",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short saia terb",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d298"
+      }
+    },
+    {
+      "peca": "blusa inf",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d299"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Raniele Ferreira"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "985667554"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d29f"
+  },
+  "id_pedido": "1904",
+  "__v": 0,
+  "comanda": "2778",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "44",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2a0"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Hellen Lacerda"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996986612"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2a4"
+  },
+  "id_pedido": "1907",
+  "__v": 0,
+  "comanda": "2785",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2a5"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Barbara B Aguiar"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999941346"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2a9"
+  },
+  "id_pedido": "1911",
+  "__v": 0,
+  "comanda": "2816",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2aa"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Maria Elaudete"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987466915"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2ae"
+  },
+  "id_pedido": "1914",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2af"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Daviele Maia"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "994400812"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2b3"
+  },
+  "id_pedido": "1915",
+  "__v": 0,
+  "comanda": "2831",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "92cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2b4"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "92cm aumentar na cintura 1 dedo",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2b5"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Isabel"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "986680028"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2bb"
+  },
+  "id_pedido": "1918",
+  "__v": 0,
+  "comanda": "2879",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2bc"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Denise Soares"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988811255"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2c0"
+  },
+  "id_pedido": "1920",
+  "__v": 0,
+  "comanda": "2883",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2c1"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Samanta"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988166471"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2c5"
+  },
+  "id_pedido": "1923",
+  "__v": 0,
+  "comanda": "2903",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "comp 87",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2c6"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Ana Patrícia"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988734530"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2ca"
+  },
+  "id_pedido": "1926",
+  "__v": 0,
+  "comanda": "2913",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "102cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2cb"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2cc"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Olímpia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988476434"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2d2"
+  },
+  "id_pedido": "1934",
+  "__v": 0,
+  "comanda": "2947",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2d3"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2d4"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Janaina"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988516825"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2da"
+  },
+  "id_pedido": "1952",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2db"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2dc"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "????"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "989406998"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2e2"
+  },
+  "id_pedido": "1954",
+  "__v": 0,
+  "comanda": "2888",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça  hel",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2e3"
+      }
+    },
+    {
+      "peca": "calça  hel",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2e4"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2e5"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Neula"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "991464414 // 991676615"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2ed"
+  },
+  "id_pedido": "1955",
+  "__v": 0,
+  "comanda": "2890",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2ee"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2ef"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Ana Kelly Rocha"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "92370709"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2f5"
+  },
+  "id_pedido": "1958",
+  "__v": 0,
+  "comanda": "2906",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2f6"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2f7"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Janderson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987277359"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d2fd"
+  },
+  "id_pedido": "1962",
+  "__v": 0,
+  "comanda": "2919",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2fe"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d2ff"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Claudia"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "992807749 // 987306293"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d305"
+  },
+  "id_pedido": "1963",
+  "__v": 0,
+  "comanda": "2921",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d306"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Erbenia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985731091"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d30a"
+  },
+  "id_pedido": "1964",
+  "__v": 0,
+  "comanda": "2923",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "100cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d30b"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d30c"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Angela"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988567652"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d312"
+  },
+  "id_pedido": "1965",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d313"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d314"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d315"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Aline Cruz"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997624470"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d31d"
+  },
+  "id_pedido": "1967",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "comp 98",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d31e"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d31f"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    " Vasconcelos"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999163626"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d325"
+  },
+  "id_pedido": "1971",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d326"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d327"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Lucinda Santos"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997584757"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d32d"
+  },
+  "id_pedido": "1974",
+  "__v": 0,
+  "comanda": "2961",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "95cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d32e"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "95cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d32f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Felipe Melo"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "99460331 // 998197882"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d335"
+  },
+  "id_pedido": "1977",
+  "__v": 0,
+  "comanda": "2973",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d336"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d337"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Vivian"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986339583"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d33d"
+  },
+  "id_pedido": "1981",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d33e"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Gecilda"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988176854"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d342"
+  },
+  "id_pedido": "1034",
+  "__v": 0,
+  "comanda": "2703",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d343"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Isabele"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996909312"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d347"
+  },
+  "id_pedido": "1946",
+  "__v": 0,
+  "comanda": "8",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d348"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d349"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d34a"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Andmessa"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981236052"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d352"
+  },
+  "id_pedido": "1948",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "102cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d353"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d354"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d355"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d356"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Cyelen"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988656626"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d360"
+  },
+  "id_pedido": "1999",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d361"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d362"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d363"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d364"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Francisca Maria de Morais"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988390187"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d36e"
+  },
+  "id_pedido": "1074",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d36f"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d370"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Raquele"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "92814730"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d376"
+  },
+  "id_pedido": "1076",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "90cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d377"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d378"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Gabriele"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "989380477"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d37e"
+  },
+  "id_pedido": "1082",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "99cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d37f"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Glaucia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987648310"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d383"
+  },
+  "id_pedido": "1009",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d384"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d385"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Antonio Victor"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987249720"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d38b"
+  },
+  "id_pedido": "1010",
+  "__v": 0,
+  "comanda": "2840",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "comp de 02 anos",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d38c"
+      }
+    },
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d38d"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d38e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Tamires"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "997876474"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d396"
+  },
+  "id_pedido": "1013",
+  "__v": 0,
+  "comanda": "2844",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d397"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Fátima"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992386690"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d39b"
+  },
+  "id_pedido": "1014",
+  "__v": 0,
+  "comanda": "2846",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d39c"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d39d"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d39e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Roxana"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "985231171"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3a6"
+  },
+  "id_pedido": "1876",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-01T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa inf",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3a7"
+      }
+    },
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3a8"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tatiana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987397446"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3ae"
+  },
+  "id_pedido": "1888",
+  "__v": 0,
+  "comanda": "2727",
+  "data_criacao": {
+    "$date": "2026-01-08T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short terb",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3af"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Vanessa"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987143461"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3b3"
+  },
+  "id_pedido": "1916",
+  "__v": 0,
+  "comanda": "2835",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3b4"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Priscia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988476623"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3b8"
+  },
+  "id_pedido": "1930",
+  "__v": 0,
+  "comanda": "2932",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "p",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3b9"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3ba"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Ane Maia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987676527"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3c0"
+  },
+  "id_pedido": "1933",
+  "__v": 0,
+  "comanda": "2946",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "75cm",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3c1"
+      }
+    },
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3c2"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Célia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997493824"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3c8"
+  },
+  "id_pedido": "1956",
+  "__v": 0,
+  "comanda": "2891",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3c9"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Brena Késia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997961506"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3cd"
+  },
+  "id_pedido": "1957",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3ce"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Aline Alves"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987862684"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3d2"
+  },
+  "id_pedido": "2657",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3d3"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Alano Gonçalves"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999856408"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3d7"
+  },
+  "id_pedido": "1069",
+  "__v": 0,
+  "comanda": "59",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça hel",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3d8"
+      }
+    },
+    {
+      "peca": "calça hel",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3d9"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Juliana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985561540"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3df"
+  },
+  "id_pedido": "1072",
+  "__v": 0,
+  "comanda": "63",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3e0"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "George"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981216480"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3e4"
+  },
+  "id_pedido": "1078",
+  "__v": 0,
+  "comanda": "69",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "calça terb",
+      "genero": "uni",
+      "tamanho": "P",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3e5"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3e6"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Raquel Carlas"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997110129"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3ec"
+  },
+  "id_pedido": "1085",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3ed"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Lucirania"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "91135405 // 92567322"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3f1"
+  },
+  "id_pedido": "1086",
+  "__v": 0,
+  "comanda": "82",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3f2"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Janaina"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "91124934"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3f6"
+  },
+  "id_pedido": "1087",
+  "__v": 0,
+  "comanda": "83",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3f7"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3f8"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988669617"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d3fe"
+  },
+  "id_pedido": "1094",
+  "__v": 0,
+  "comanda": "96",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short hel",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d3ff"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Camila Alves"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "991512722"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d403"
+  },
+  "id_pedido": "1913",
+  "__v": 0,
+  "comanda": "2818",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d404"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d405"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Isabel"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986680028"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d40b"
+  },
+  "id_pedido": "1016",
+  "__v": 0,
+  "comanda": "2855",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d40c"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d40d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Larissa"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981642690"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d413"
+  },
+  "id_pedido": "1945",
+  "__v": 0,
+  "comanda": "1",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d414"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Marcilia"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987829454"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d418"
+  },
+  "id_pedido": "1925",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d419"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Simony Lira do Nascimento"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999641510"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d41d"
+  },
+  "id_pedido": "1997",
+  "__v": 0,
+  "comanda": "25",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d41e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Glaucia Saudano"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987648310"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d422"
+  },
+  "id_pedido": "1940",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d423"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Rose Araujo"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996267578"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d427"
+  },
+  "id_pedido": "1966",
+  "__v": 0,
+  "comanda": "2930",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d428"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "989013439 // 991355022"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d42c"
+  },
+  "id_pedido": "1931",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d42d"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d42e"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Gorete Oliveira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985991605"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d434"
+  },
+  "id_pedido": "1031",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d435"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d436"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Pedro Filho"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "94348480"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d43c"
+  },
+  "id_pedido": "1079",
+  "__v": 0,
+  "comanda": "72",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d43d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Tamires"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985085726"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d441"
+  },
+  "id_pedido": "1910",
+  "__v": 0,
+  "comanda": "2812",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d442"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Nataniele"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996228807"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d446"
+  },
+  "id_pedido": "1912",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d447"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Carla Nogueira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992484765"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d44b"
+  },
+  "id_pedido": "1973",
+  "__v": 0,
+  "comanda": "2958",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d44c"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Karine"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "986374056"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d450"
+  },
+  "id_pedido": "1004",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d451"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Michael Kibeir"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "998203116"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d455"
+  },
+  "id_pedido": "1951",
+  "__v": 0,
+  "comanda": "2765 (10/01)",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "TROCA",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d456"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Ana Liana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "994339473"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d45a"
+  },
+  "id_pedido": "1929",
+  "__v": 0,
+  "comanda": "2923",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d45b"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Angela"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988567652"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d45f"
+  },
+  "id_pedido": "1019",
+  "__v": 0,
+  "comanda": "2863",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d460"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Claudenia"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996829106"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d464"
+  },
+  "id_pedido": "1901",
+  "__v": 0,
+  "comanda": "zap",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d465"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Eliane Bezerro"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988929008"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d469"
+  },
+  "id_pedido": "1909",
+  "__v": 0,
+  "comanda": "2811",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d46a"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Simone"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988642704"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d46e"
+  },
+  "id_pedido": "1090",
+  "__v": 0,
+  "comanda": "90",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d46f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Claude"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987990755"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d473"
+  },
+  "id_pedido": "1897",
+  "__v": 0,
+  "comanda": "2753",
+  "data_criacao": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d474"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Elaine Sales"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "986060095"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d478"
+  },
+  "id_pedido": "1695",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d479"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d47a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Marilane"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996617779"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d480"
+  },
+  "id_pedido": "1692",
+  "__v": 0,
+  "comanda": "2792",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d481"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d482"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Thiara Bruna"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "996671618"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d488"
+  },
+  "id_pedido": "1005",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d489"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Gecilda"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988176854"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d48d"
+  },
+  "id_pedido": "1017",
+  "__v": 0,
+  "comanda": "2857",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d48e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Liana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997603528"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d492"
+  },
+  "id_pedido": "1898",
+  "__v": 0,
+  "comanda": "2759",
+  "data_criacao": {
+    "$date": "2026-01-10T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d493"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Daniele"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986464763"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d497"
+  },
+  "id_pedido": "1071",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d498"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Marcia Menezes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "991243666"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d49c"
+  },
+  "id_pedido": "1995",
+  "__v": 0,
+  "comanda": "21",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d49d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Helida"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986795344"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4a1"
+  },
+  "id_pedido": "1061",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697795a2cf75d3cc6aacc889"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Klecia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985368924"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4a6"
+  },
+  "id_pedido": "1878",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-07T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4a7"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Alex"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "984221013"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4ab"
+  },
+  "id_pedido": "1697",
+  "__v": 0,
+  "comanda": "1697",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4ac"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Irlene"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988395404"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4b0"
+  },
+  "id_pedido": "1075",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4b1"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Meara Ribeiro"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999748327"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4b5"
+  },
+  "id_pedido": "1996",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4b6"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Rafaela"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988418901"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4ba"
+  },
+  "id_pedido": "1062",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4bb"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4bc"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ellen Lacerda"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "96986612"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4c2"
+  },
+  "id_pedido": "1950",
+  "__v": 0,
+  "comanda": "22",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4c3"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Irmã Edralda"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996525332"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4c7"
+  },
+  "id_pedido": "1893",
+  "__v": 0,
+  "comanda": "2884",
+  "data_criacao": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4c8"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Samantha"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988166471"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4cc"
+  },
+  "id_pedido": "1063",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4cd"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Rafaela Araujo"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "99707833"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4d1"
+  },
+  "id_pedido": "1969",
+  "__v": 0,
+  "comanda": "2943",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "ma",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4d2"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Magna Ferreira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999551780"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4d6"
+  },
+  "id_pedido": "1030",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4d7"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Joice Cândido"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999289909"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4db"
+  },
+  "id_pedido": "1026",
+  "__v": 0,
+  "comanda": "2884",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "pa",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4dc"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Narfisa"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988201032"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69777c78fa4637a3eae0d4e0"
+  },
+  "id_pedido": "1942",
+  "__v": 0,
+  "comanda": "2998",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "t?",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "69777c78fa4637a3eae0d4e1"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Claudete"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987466915"
+  ]
+},
+{
+  "_id": {
+    "$oid": "697799f5de1933c8829b7ff6"
+  },
+  "id_pedido": "0001",
+  "escola": "A Teste",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "eu"
+  ],
+  "telefones": [
+    "(85) 9.8742-9998"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "a teste",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 2,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697799f5de1933c8829b7ff7"
+      }
+    },
+    {
+      "peca": "a teste CONCLUIDO",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697799f5de1933c8829b7ff8"
+      }
+    }
+  ],
+  "__v": 0
+}]
