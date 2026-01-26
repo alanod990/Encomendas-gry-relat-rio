@@ -146,3 +146,26 @@ h3 {
         padding: 10px;
     }
 }
+
+/* --- Estilos para Peças Customizadas --- */
+.custom-alert {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 0.85em;
+    margin-top: 15px;
+    border-top: 2px solid #f5c6cb;
+    text-align: center;
+}
+
+.tabela-custom th {
+    background-color: #f5c6cb !important; /* Vermelho claro no cabeçalho */
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.tabela-custom td {
+    border: 1px solid #f5c6cb;
+    background-color: #fff;
+}
