@@ -2,22 +2,30 @@
 let ID_EDICAO = null;
 
 document.addEventListener("DOMContentLoaded", async () => {
-  // Verifica se tem ID na URL (ex: cadastro.html?id=12345)
+  // Verifica se tem ID na URL
   const params = new URLSearchParams(window.location.search);
   ID_EDICAO = params.get("id");
 
+  const btnPrincipal = document.getElementById("btnSalvarPrincipal");
+  const tituloPagina = document.querySelector("h1");
+
   if (ID_EDICAO) {
-    document.querySelector("h1").innerText = "✏️ Editar Encomenda";
-    document.querySelector(".btn-save").innerText = "🔄 ATUALIZAR PEDIDO";
-    document.querySelector(".btn-save").style.backgroundColor = "#ffc107";
-    document.querySelector(".btn-save").style.color = "#000";
+    // MODO EDIÇÃO
+    tituloPagina.innerText = "✏️ Editar Encomenda";
+    btnPrincipal.innerText = "🔄 ATUALIZAR ENCOMENDA"; // Texto solicitado
+    btnPrincipal.style.backgroundColor = "#ffc107"; // Amarelo
+    btnPrincipal.style.color = "#000";
+
     await carregarDadosParaEdicao(ID_EDICAO);
   } else {
-    // Modo Cadastro Normal
+    // MODO CRIAÇÃO
+    tituloPagina.innerText = "📝 Nova Venda";
+    btnPrincipal.innerText = "💾 SALVAR ENCOMENDA"; // Texto solicitado
+
     document.getElementById("data_criacao").valueAsDate = new Date();
     addResponsavel();
     addTelefone();
-    adicionarItem(); // Item vazio inicial
+    adicionarItem();
   }
 });
 
