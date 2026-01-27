@@ -193,19 +193,14 @@ async function gerarRelatorioHierarquico() {
 
         // TABELA CUSTOMIZADA
         if (pecasCustom[nomePeca] && pecasCustom[nomePeca].length > 0) {
-          const listaCustom = pecasCustom[nomePeca];
-
-          const avisoDiv = document.createElement("div");
-          avisoDiv.classList.add("custom-alert");
-          avisoDiv.innerHTML = "⚠️ Peças com Medidas/Obs Especiais";
-          pecaDiv.appendChild(avisoDiv);
+          const listaCustom = pecasCustom[nomePeca];      
 
           const tabelaCustom = document.createElement("table");
           tabelaCustom.classList.add("tabela-variacoes", "tabela-custom");
           tabelaCustom.innerHTML = `
                         <thead>
                             <tr style="background-color: #f8d7da;">
-                                <th>Ped</th> <th>Gen</th>
+                                <th>Gen</th>
                                 <th>Tam</th>
                                 <th>Qtd</th>
                                 <th>Observação</th>
@@ -218,12 +213,12 @@ async function gerarRelatorioHierarquico() {
           listaCustom.forEach((item) => {
             const tr = document.createElement("tr");
             tr.innerHTML = `
-                            <td><span class="obs-id">${item.id_pedido}</span></td>
                             <td>${item.genero.toUpperCase()}</td>
                             <td>${item.tamanho}</td>
                             <td style="font-weight:bold">${item.qtd}</td>
                             <td style="text-align:left; padding-left:8px; color: #721c24;">
-                                <strong>${item.obs}</strong>
+                                <strong>${item.obs}</strong> <br>
+                                <span style="font-size:0.7em; color:#666;">(Encomenda: ${item.id_pedido})</span>
                             </td>
                         `;
             tbodyCustom.appendChild(tr);
@@ -246,63 +241,105 @@ async function gerarRelatorioHierarquico() {
   }
 }
 
-// --- FUNÇÃO NOVA: CALCULAR E EXIBIR PRIORIDADES ---
+// --- FUNÇÃO ATUALIZADA: PRIORIDADES COM CONTAGEM E ORDENAÇÃO ---
 function renderizarPrioridades(diasLimite) {
-  const container = document.getElementById("lista-prioridade");
-  container.innerHTML = "";
-  const hoje = new Date();
+    const container = document.getElementById('lista-prioridade');
+    container.innerHTML = '';
+    const hoje = new Date();
+    
+    // Estrutura: { 'Frei': { total: 10, itens: { 'Calça': 5, 'Blusa': 5 } } }
+    const atrasosPorEscola = {};
+    let contagemPedidosAtrasados = 0;
+    let totalPecasAtrasadasGeral = 0;
 
-  // Conjunto para guardar nomes únicos de peças atrasadas
-  const pecasAtrasadas = new Set();
-  let contagemPedidosAtrasados = 0;
+    const pedidosAtivos = DADOS_GLOBAIS.filter(p => p.status_pedido !== 'Cancelado' && p.status_pedido !== 'Entregue');
 
-  const pedidosAtivos = DADOS_GLOBAIS.filter(
-    (p) => p.status_pedido !== "Cancelado" && p.status_pedido !== "Entregue",
-  );
+    pedidosAtivos.forEach(pedido => {
+        // Verifica atraso do PEDIDO
+        const dataCriacao = new Date(pedido.data_criacao);
+        const diasPassados = Math.floor((hoje - dataCriacao) / (1000 * 60 * 60 * 24));
 
-  pedidosAtivos.forEach((pedido) => {
-    // Verifica atraso
-    const dataCriacao = new Date(pedido.data_criacao);
-    const diasPassados = Math.floor(
-      (hoje - dataCriacao) / (1000 * 60 * 60 * 24),
-    );
+        if (diasPassados >= diasLimite) {
+            // Verifica se o pedido tem itens não prontos
+            const temPendencia = pedido.itens.some(i => i.status_producao !== 'Pronta');
+            
+            if (temPendencia) {
+                contagemPedidosAtrasados++;
+                
+                // Inicializa a escola se não existir
+                if (!atrasosPorEscola[pedido.escola]) {
+                    atrasosPorEscola[pedido.escola] = { total: 0, itens: {} };
+                }
 
-    if (diasPassados >= diasLimite) {
-      // Verifica se o pedido ainda tem itens não prontos
-      const temPendencia = pedido.itens.some(
-        (i) => i.status_producao !== "Pronta",
-      );
+                // Processa os itens pendentes deste pedido
+                pedido.itens.forEach(item => {
+                    if (item.status_producao !== 'Pronta') {
+                        // Incrementa contagem da escola
+                        atrasosPorEscola[pedido.escola].total += item.quantidade;
+                        totalPecasAtrasadasGeral += item.quantidade;
 
-      if (temPendencia) {
-        contagemPedidosAtrasados++;
-        // Adiciona os nomes das peças pendentes na lista
-        pedido.itens.forEach((item) => {
-          if (item.status_producao !== "Pronta") {
-            pecasAtrasadas.add(item.peca);
-          }
-        });
-      }
+                        // Incrementa contagem do tipo de peça
+                        if (!atrasosPorEscola[pedido.escola].itens[item.peca]) {
+                            atrasosPorEscola[pedido.escola].itens[item.peca] = 0;
+                        }
+                        atrasosPorEscola[pedido.escola].itens[item.peca] += item.quantidade;
+                    }
+                });
+            }
+        }
+    });
+
+    if (contagemPedidosAtrasados === 0) {
+        container.innerHTML = '<span style="color:green; padding:10px;">✅ Nenhum atraso crítico!</span>';
+        return;
     }
-  });
 
-  if (pecasAtrasadas.size === 0) {
-    container.innerHTML =
-      '<span style="color:green">Nenhum atraso crítico!</span>';
-    return;
-  }
+    // --- ORDENAÇÃO DAS ESCOLAS (Maior quantidade de atrasos primeiro) ---
+    const listaEscolasOrdenada = Object.keys(atrasosPorEscola).sort((a, b) => {
+        return atrasosPorEscola[b].total - atrasosPorEscola[a].total;
+    });
 
-  // Cria as tags visuais
-  pecasAtrasadas.forEach((nomePeca) => {
-    const tag = document.createElement("span");
-    tag.classList.add("priority-tag");
-    tag.innerText = nomePeca;
-    container.appendChild(tag);
-  });
+    // --- RENDERIZAÇÃO ---
+    listaEscolasOrdenada.forEach(escola => {
+        const dadosEscola = atrasosPorEscola[escola];
+        
+        const escolaBlock = document.createElement("div");
+        escolaBlock.classList.add("priority-school-block");
+        
+        const titulo = document.createElement("div");
+        titulo.classList.add("priority-school-title");
+        // Exibe: Frei (13)
+        titulo.innerText = `${escola} (${dadosEscola.total})`;
+        
+        const tagsDiv = document.createElement("div");
+        tagsDiv.style.display = "flex";
+        tagsDiv.style.flexWrap = "wrap";
+        tagsDiv.style.gap = "5px";
 
-  const resumo = document.createElement("div");
-  resumo.style.width = "100%";
-  resumo.style.marginTop = "10px";
-  resumo.style.fontWeight = "bold";
-  resumo.innerText = `Total: ${contagemPedidosAtrasados} pedidos com mais de ${diasLimite} dias. Focar nestas peças acima.`;
-  container.appendChild(resumo);
+        // Ordena as peças dentro da escola também (opcional, mas fica bonito)
+        const pecasOrdenadas = Object.keys(dadosEscola.itens).sort((a, b) => dadosEscola.itens[b] - dadosEscola.itens[a]);
+
+        pecasOrdenadas.forEach(nomePeca => {
+            const qtd = dadosEscola.itens[nomePeca];
+            const tag = document.createElement("span");
+            tag.classList.add("priority-tag");
+            // Exibe: calça hel (3)
+            tag.innerText = `${nomePeca} (${qtd})`;
+            tagsDiv.appendChild(tag);
+        });
+
+        escolaBlock.appendChild(titulo);
+        escolaBlock.appendChild(tagsDiv);
+        container.appendChild(escolaBlock);
+    });
+
+    const resumo = document.createElement("div");
+    resumo.style.width = "100%";
+    resumo.style.marginTop = "15px";
+    resumo.style.borderTop = "1px solid #dc3545";
+    resumo.style.paddingTop = "10px";
+    resumo.style.fontWeight = "bold";
+    resumo.style.color = "#dc3545";
+    resumo.innerText = `Total Crítico: ${totalPecasAtrasadasGeral} peças em ${contagemPedidosAtrasados} pedidos atrasados.`;
+    container.appendChild(resumo);
 }

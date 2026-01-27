@@ -230,3 +230,32 @@ h3 {
     border-radius: 4px;
     font-size: 0.9em;
 }
+/* --- Novo CSS para Prioridades Agrupadas --- */
+
+.priority-school-block {
+    background-color: white;
+    border: 1px solid #f5c6cb;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    flex: 1 1 200px; /* Cresce e ocupa espaço */
+    max-width: 100%;
+}
+
+.priority-school-title {
+    font-weight: bold;
+    color: #721c24;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 8px;
+    padding-bottom: 4px;
+    font-size: 0.95em;
+    text-transform: uppercase;
+}
+
+/* Ajuste na lista principal para virar um Grid flexível */
+.priority-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start; /* Alinha os blocos no topo */
+}

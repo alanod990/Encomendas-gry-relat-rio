@@ -1,9 +1,8 @@
-let TODAS_VENDAS = []; // Guarda tudo na memória
-let VENDAS_FILTRADAS = []; // Guarda o resultado da busca
+let TODAS_VENDAS = [];
+let VENDAS_FILTRADAS = [];
 let PAGINA_ATUAL = 1;
-const ITENS_POR_PAGINA = 20; // Limite para não pesar a renderização
+const ITENS_POR_PAGINA = 20;
 
-// --- INICIALIZAÇÃO ---
 document.addEventListener("DOMContentLoaded", async () => {
   await carregarDados();
   let timeout;
@@ -17,6 +16,12 @@ async function carregarDados() {
   try {
     const res = await fetch("http://localhost:3000/api/vendas");
     TODAS_VENDAS = await res.json();
+
+    // Ordenação padrão: Mais recentes primeiro
+    TODAS_VENDAS.sort(
+      (a, b) => new Date(b.data_criacao) - new Date(a.data_criacao),
+    );
+
     VENDAS_FILTRADAS = TODAS_VENDAS;
     renderizarLista();
   } catch (erro) {
@@ -25,45 +30,43 @@ async function carregarDados() {
   }
 }
 
-// --- FUNÇÕES DE ATUALIZAÇÃO RÁPIDA (NOVAS) ---
-
-// 1. Alternar Status do PEDIDO Inteiro
+// --- FUNÇÕES DE ATUALIZAÇÃO ---
 async function atualizarStatusPedido(idMongo, novoStatus) {
-  // Acha a venda na memória local primeiro
   const venda = TODAS_VENDAS.find((v) => v._id === idMongo);
   if (!venda) return;
-
-  venda.status_pedido = novoStatus; // Atualiza visualmente logo (Otimista)
-
+  venda.status_pedido = novoStatus;
   try {
     await fetch(`http://localhost:3000/api/vendas/${idMongo}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(venda),
     });
-    // Não precisa dar alert, só recarrega pra confirmar visual
-    carregarDados();
+    renderizarLista(); // Re-renderiza para aplicar nova cor
   } catch (erro) {
-    alert("Erro ao atualizar status: " + erro);
+    alert("Erro: " + erro);
   }
 }
 
-// 2. Alternar Status de um ITEM (Checkbox)
 async function toggleItemStatus(idMongo, indexItem, checkbox) {
   const venda = TODAS_VENDAS.find((v) => v._id === idMongo);
   if (!venda) return;
 
-  // Muda o status no objeto local
-  const novoStatus = checkbox.checked ? "Pronta" : "Aguardando";
-  venda.itens[indexItem].status_producao = novoStatus;
+  venda.itens[indexItem].status_producao = checkbox.checked
+    ? "Pronta"
+    : "Aguardando";
 
-  // --- LÓGICA AUTOMÁTICA: SE TUDO ESTIVER PRONTO, MARCA PEDIDO COMO PRONTO ---
+  // Auto-update status se tudo estiver pronto
   const todosProntos = venda.itens.every((i) => i.status_producao === "Pronta");
   if (todosProntos && venda.status_pedido === "Pendente") {
-    venda.status_pedido = "Pronta (Aguardando Retirada)"; // Ou outro status que preferir
-    alert("🎉 Todas as peças prontas! Status do pedido atualizado.");
+    if (
+      confirm(
+        "Todas as peças prontas! Marcar pedido como 'Pronto para Entrega'?",
+      )
+    ) {
+      // Você pode criar um status específico ou deixar visualmente verde
+      // Por enquanto, vamos manter Pendente mas o visual ficará verde pela lógica de cor
+    }
   }
-  // -----------------------------------------------------------------------------
 
   try {
     await fetch(`http://localhost:3000/api/vendas/${idMongo}`, {
@@ -71,14 +74,104 @@ async function toggleItemStatus(idMongo, indexItem, checkbox) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(venda),
     });
-    carregarDados(); // Recarrega para pintar as cores certas
+    renderizarLista();
   } catch (erro) {
-    checkbox.checked = !checkbox.checked; // Desfaz se der erro
-    alert("Erro ao salvar item.");
+    checkbox.checked = !checkbox.checked;
+    alert("Erro ao salvar.");
   }
 }
 
-// --- RENDERIZAÇÃO E PAGINAÇÃO ---
+// --- LÓGICA DE FILTRO E ORDENAÇÃO (POWER SEARCH) ---
+function aplicarFiltros(texto) {
+  let termos = texto.toLowerCase().split(" ");
+  let criterioOrdenacao = null;
+
+  // 1. Extrai comando de ordenação (ex: sort:atraso)
+  termos = termos.filter((termo) => {
+    if (termo.startsWith("sort:")) {
+      criterioOrdenacao = termo.split(":")[1];
+      return false; // Remove da lista de busca textual
+    }
+    return true;
+  });
+
+  // 2. Filtra os Itens
+  VENDAS_FILTRADAS = TODAS_VENDAS.filter((venda) => {
+    return termos.every((termo) => {
+      if (!termo) return true;
+
+      if (termo.includes(":")) {
+        const [chave, valor] = termo.split(":");
+        if (chave === "id")
+          return venda.id_pedido.toLowerCase().includes(valor);
+        if (chave === "escola")
+          return venda.escola.toLowerCase().includes(valor);
+        if (chave === "resp")
+          return venda.responsaveis.some((r) =>
+            r.toLowerCase().includes(valor),
+          );
+        if (chave === "tel")
+          return venda.telefones.some((t) => t.includes(valor));
+        if (chave === "comanda")
+          return venda.comanda && venda.comanda.includes(valor);
+        if (chave === "status")
+          return venda.status_pedido.toLowerCase().includes(valor);
+      }
+      const textoGeral = JSON.stringify(venda).toLowerCase();
+      return textoGeral.includes(termo);
+    });
+  });
+
+  // 3. Aplica Ordenação (Se houver comando)
+  if (criterioOrdenacao) {
+    ordenarLista(criterioOrdenacao);
+  } else {
+    // Padrão: ID Decrescente (Mais novos primeiro se o ID for sequencial ou data)
+    // Se quiser padrão por Data:
+    // VENDAS_FILTRADAS.sort((a, b) => new Date(b.data_criacao) - new Date(a.data_criacao));
+  }
+
+  PAGINA_ATUAL = 1;
+  renderizarLista();
+}
+
+function ordenarLista(criterio) {
+  const hoje = new Date();
+
+  VENDAS_FILTRADAS.sort((a, b) => {
+    switch (criterio) {
+      case "id": // sort:id
+        return a.id_pedido.localeCompare(b.id_pedido, undefined, {
+          numeric: true,
+        });
+
+      case "escola": // sort:escola
+        return a.escola.localeCompare(b.escola);
+
+      case "recentes": // sort:recentes (Data Decrescente)
+        return new Date(b.data_criacao) - new Date(a.data_criacao);
+
+      case "antigos": // sort:antigos (Data Crescente)
+        return new Date(a.data_criacao) - new Date(b.data_criacao);
+
+      case "atraso": // sort:atraso (Mais atrasados primeiro)
+        // Pendentes aparecem primeiro, ordenados por data antiga
+        if (a.status_pedido !== "Pendente" && b.status_pedido === "Pendente")
+          return 1;
+        if (a.status_pedido === "Pendente" && b.status_pedido !== "Pendente")
+          return -1;
+        return new Date(a.data_criacao) - new Date(b.data_criacao);
+
+      case "status": // sort:status
+        return a.status_pedido.localeCompare(b.status_pedido);
+
+      default:
+        return 0;
+    }
+  });
+}
+
+// --- RENDERIZAÇÃO ---
 function renderizarLista() {
   const container = document.getElementById("ordersList");
   container.innerHTML = "";
@@ -86,7 +179,6 @@ function renderizarLista() {
   const inicio = (PAGINA_ATUAL - 1) * ITENS_POR_PAGINA;
   const itensPagina = VENDAS_FILTRADAS.slice(inicio, inicio + ITENS_POR_PAGINA);
 
-  // Paginação
   const totalPaginas =
     Math.ceil(VENDAS_FILTRADAS.length / ITENS_POR_PAGINA) || 1;
   document.getElementById("pageInfo").innerText =
@@ -103,31 +195,39 @@ function renderizarLista() {
   itensPagina.forEach((venda) => {
     const div = document.createElement("div");
     div.classList.add("order-card");
+
     const statusInfo = calcularStatusInteligente(venda);
 
-    // Dropdown de Status (Substitui o badge fixo na visualização)
+    // Define estilo da barra
+    let estiloHeader = "";
+    let classeHeader = "";
+
+    if (statusInfo.corHex) {
+      // Se for atrasado, usamos cor dinâmica via style inline
+      estiloHeader = `background-color: ${statusInfo.corHex} !important;`;
+      classeHeader = "bg-atrasado"; // Para manter borda e fonte
+    } else {
+      // Se for status normal, usamos classes CSS
+      classeHeader = statusInfo.classe;
+    }
+
     const selectStatus = `
             <select onchange="atualizarStatusPedido('${venda._id}', this.value)" 
-                    style="padding: 5px; border-radius: 5px; border: 1px solid #ccc; background-color: ${statusInfo.corFundo}; cursor: pointer;">
+                    style="padding: 5px; border-radius: 5px; border: 1px solid #ccc; opacity: 0.9; cursor: pointer;">
                 <option value="Pendente" ${venda.status_pedido === "Pendente" ? "selected" : ""}>Pendente</option>
                 <option value="Entregue" ${venda.status_pedido === "Entregue" ? "selected" : ""}>Entregue</option>
                 <option value="Cancelado" ${venda.status_pedido === "Cancelado" ? "selected" : ""}>Cancelado</option>
             </select>
         `;
 
-    // AQUI ESTAVA O ERRO: O HTML antigo não usava o selectStatus nem as checkboxes
     div.innerHTML = `
-            <div class="order-header" onclick="toggleDetails(this)">
+            <div class="order-header ${classeHeader}" style="${estiloHeader}" onclick="toggleDetails(this)">
                 <div><strong>${venda.id_pedido}</strong></div>
                 <div>${venda.escola}</div>
                 <div>${venda.responsaveis[0] || "-"}</div>
                 <div>${formatarData(venda.data_criacao)}</div>
-                <div class="${venda.pago ? "pago-sim" : "pago-nao"}">
-                    ${venda.pago ? (venda.comanda ? "Comanda: " + venda.comanda : "Pago") : "Pendente"}
-                </div>
-                
-                <div onclick="event.stopPropagation()">${selectStatus} <br><small style="font-size:0.7em">${statusInfo.texto}</small></div>
-                
+                <div>${selectStatus}</div>
+                <div style="font-weight:bold; font-size:0.9em;">${statusInfo.texto}</div>
                 <div>▼</div>
             </div>
             
@@ -139,13 +239,12 @@ function renderizarLista() {
                     </div>
                     <div style="display:flex; gap:10px;">
                          <button class="btn-action btn-delete" onclick="deletarVenda('${venda._id}')" style="background:#dc3545; color:white; border:none; padding:5px 10px; border-radius:4px; cursor:pointer;">🗑</button>
-                         <a href="cadastro.html?id=${venda._id}" class="btn-action btn-edit" style="background:#ffc107; color:black; text-decoration:none; padding:5px 10px; border-radius:4px; font-size:13px; font-weight:bold;">✏️ Editar Completo</a>
+                         <a href="cadastro.html?id=${venda._id}" class="btn-action btn-edit" style="background:#ffc107; color:black; text-decoration:none; padding:5px 10px; border-radius:4px; font-size:13px; font-weight:bold;">✏️ Editar</a>
                     </div>
                 </div>
                 
                 <table style="width:100%; border-collapse:collapse;">
                     <tr style="background:#eee;"><th>Pronto?</th><th>Peça</th><th>Gen</th><th>Tam</th><th>Qtd</th><th>Obs</th></tr>
-                    
                     ${venda.itens
                       .map(
                         (item, index) => `
@@ -172,29 +271,45 @@ function renderizarLista() {
   });
 }
 
-// --- LÓGICA DE NEGÓCIO (STATUS) ---
+// --- LÓGICA DE CORES INTELIGENTE ---
 function calcularStatusInteligente(venda) {
   const hoje = new Date();
-  // Se status for finalizado, retorna cor fixa
-  if (venda.status_pedido === "Entregue")
-    return { texto: "", corFundo: "#cce5ff" }; // Azul claro
-  if (venda.status_pedido === "Cancelado")
-    return { texto: "", corFundo: "#e2e3e5" }; // Cinza
 
-  // Lógica de dias passados para Pendentes
+  // 1. Status Definitivos (Azul e Cinza)
+  if (venda.status_pedido === "Entregue") {
+    return { texto: "Entregue", classe: "bg-entregue" };
+  }
+  if (venda.status_pedido === "Cancelado") {
+    return { texto: "Cancelado", classe: "bg-cancelado" };
+  }
+
+  // 2. Verifica se tudo está pronto (Verde)
+  const tudoPronto = venda.itens.every((i) => i.status_producao === "Pronta");
+  if (tudoPronto) {
+    return { texto: "Pronto p/ Entrega", classe: "bg-pronto" };
+  }
+
+  // 3. Pendente e Atrasado (Vermelho Dinâmico)
   const dataCriacao = new Date(venda.data_criacao);
   const diasPassados = Math.floor((hoje - dataCriacao) / (1000 * 60 * 60 * 24));
 
-  // Verifica se todos os itens estão prontos
-  const tudoPronto = venda.itens.every((i) => i.status_producao === "Pronta");
+  if (diasPassados > 30) {
+    // Cálculo de Intensidade do Vermelho (HSL)
+    // 30 dias = L 90% (vermelho bem claro)
+    // 90 dias = L 60% (vermelho escuro/intenso)
 
-  if (tudoPronto) {
-    return { texto: "Pronto para entrega", corFundo: "#d1e7dd" }; // Verde claro
+    let lightness = 90 - (diasPassados - 30) * 0.5;
+    if (lightness < 60) lightness = 60; // Limite de escuridão
+
+    return {
+      texto: `${diasPassados} dias atrasado`,
+      classe: "bg-atrasado", // Mantém a borda e fonte
+      corHex: `hsl(0, 100%, ${lightness}%)`, // Fundo dinâmico
+    };
   }
 
-  if (diasPassados > 30)
-    return { texto: `${diasPassados} dias`, corFundo: "#f8d7da" }; // Vermelho claro
-  return { texto: `${diasPassados} dias`, corFundo: "#fff3cd" }; // Amarelo claro
+  // 4. Pendente Normal (Amarelo)
+  return { texto: `Em produção (${diasPassados} dias)`, classe: "bg-pendente" };
 }
 
 // --- UTILITÁRIOS ---
@@ -215,60 +330,18 @@ function toggleDetails(header) {
   details.classList.toggle("open");
 }
 
-function toggleHelp() {
-  const box = document.getElementById("helpBox");
-  box.style.display = box.style.display === "block" ? "none" : "block";
-}
-
-// Lógica de Filtro (MANTIDA)
-function aplicarFiltros(texto) {
-  const termos = texto.toLowerCase().split(" ");
-  VENDAS_FILTRADAS = TODAS_VENDAS.filter((venda) => {
-    return termos.every((termo) => {
-      if (!termo) return true;
-      if (termo.includes(":")) {
-        const [chave, valor] = termo.split(":");
-        if (chave === "id")
-          return venda.id_pedido.toLowerCase().includes(valor);
-        if (chave === "escola")
-          return venda.escola.toLowerCase().includes(valor);
-        if (chave === "resp")
-          return venda.responsaveis.some((r) =>
-            r.toLowerCase().includes(valor),
-          );
-        if (chave === "tel")
-          return venda.telefones.some((t) => t.includes(valor));
-        if (chave === "comanda")
-          return venda.comanda && venda.comanda.includes(valor);
-        if (chave === "status")
-          return venda.status_pedido.toLowerCase().includes(valor);
-      }
-      const textoGeral = JSON.stringify(venda).toLowerCase();
-      return textoGeral.includes(termo);
-    });
-  });
-  PAGINA_ATUAL = 1;
-  renderizarLista();
-}
-
 async function deletarVenda(id) {
-  if (
-    confirm(
-      "Tem certeza que deseja apagar este pedido? Isso não pode ser desfeito.",
-    )
-  ) {
+  if (confirm("Tem certeza que deseja apagar este pedido?")) {
     try {
       const res = await fetch(`http://localhost:3000/api/vendas/${id}`, {
         method: "DELETE",
       });
       if (res.ok) {
-        alert("Pedido apagado!");
+        alert("Apagado!");
         carregarDados();
-      } else {
-        alert("Erro ao apagar.");
       }
-    } catch (erro) {
-      console.error(erro);
+    } catch (e) {
+      console.error(e);
     }
   }
 }

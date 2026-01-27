@@ -64,3 +64,40 @@ body { font-family: 'Segoe UI', sans-serif; background-color: #f0f2f5; padding: 
 .pagination { display: flex; justify-content: center; gap: 10px; margin-top: 20px; align-items: center; }
 .btn-page { padding: 10px 15px; border: 1px solid #ccc; background: white; cursor: pointer; border-radius: 5px; }
 .btn-page:disabled { background: #eee; cursor: not-allowed; }
+
+/* --- Cores de Status para a Barra (Header) --- */
+
+/* Entregue (Azul) */
+.bg-entregue {
+    background-color: #cce5ff !important; /* Azul claro */
+    border-left: 5px solid #004085;
+    color: #004085;
+}
+
+/* Pronto para Entrega (Verde) */
+.bg-pronto {
+    background-color: #d4edda !important; /* Verde claro */
+    border-left: 5px solid #155724;
+    color: #155724;
+}
+
+/* Cancelado (Cinza) */
+.bg-cancelado {
+    background-color: #e2e3e5 !important;
+    border-left: 5px solid #383d41;
+    color: #383d41;
+}
+
+/* Pendente Normal (Amarelo/Padrão) */
+.bg-pendente {
+    background-color: #fff3cd;
+    border-left: 5px solid #856404;
+    color: #856404;
+}
+
+/* Atrasado (Vermelho Base) - A intensidade será via JS */
+.bg-atrasado {
+    border-left: 5px solid #721c24;
+    color: #721c24;
+    font-weight: bold;
+}
