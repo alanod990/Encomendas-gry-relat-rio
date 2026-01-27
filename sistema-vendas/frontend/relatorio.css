@@ -34,14 +34,15 @@ h3 {
     padding: 5px;
     
     /* Define um tamanho base, mas permite crescer se sobrar espaço */
-    flex: 1 1 150px; 
+    flex: 1 1 220px; 
     /* Explicação do flex:
        1 (grow): Pode esticar para preencher buracos vazios
        1 (shrink): Pode encolher se faltar espaço
        200px (basis): Tamanho ideal mínimo. Se a tela for pequena, ele ajusta. */
     
-    min-width: 120px; /* Segurança para não ficar muito espremido em celulares */
-    max-width: 300px; /* Opcional: para não ficarem largos demais em telas gigantes */
+    min-width: 200px; /* Segurança para não ficar muito espremido em celulares */
+    max-width: 600px; /* Opcional: para não ficarem largos demais em telas gigantes */
+    padding: 10px;
 }
 
 /* Título da Peça (H3) */
@@ -115,12 +116,13 @@ h3 {
 }
 
 /* --- Ajuste nos Cards para a Tabela Caber --- */
-.peca-div {
-    /* Aumentei um pouco a largura mínima para a tabela não quebrar feio */
-    flex: 1 1 180px; 
-    min-width: 140px; 
-    padding: 10px;
-}
+
+/*.peca-div {
+/*    /* Aumentei um pouco a largura mínima para a tabela não quebrar feio */
+/*    flex: 1 1 180px; 
+/*    min-width: 140px; 
+/*    padding: 10px;
+/*}
 
 /* --- CONFIGURAÇÃO DE IMPRESSÃO (O Segredo!) --- */
 @media print {
