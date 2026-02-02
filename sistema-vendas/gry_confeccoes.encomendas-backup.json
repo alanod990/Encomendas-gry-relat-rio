@@ -1,0 +1,4781 @@
+[{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbd58"
+  },
+  "id_pedido": "1002",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "mas",
+      "tamanho": "GA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd59"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "mas",
+      "tamanho": "GA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd5a"
+      }
+    },
+    {
+      "peca": "caclça terberim",
+      "genero": "mas",
+      "tamanho": "46",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd5b"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "44",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd5c"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Juciene"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999613171"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbd68"
+  },
+  "id_pedido": "1003",
+  "__v": 0,
+  "comanda": "2817",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia helanca",
+      "genero": "fem",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "cintura 71 comp 70",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd69"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Janaina"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997318046"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbd6d"
+  },
+  "id_pedido": "1007",
+  "__v": 0,
+  "comanda": "2827",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia helanca",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "afroxar elástico 87cm cintura",
+      "_id": {
+        "$oid": "6978e8d34d4f21a64106fa5d"
+      }
+    },
+    {
+      "peca": "vestido fundamental II",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8d34d4f21a64106fa5e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Kilvia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987063838"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbd75"
+  },
+  "id_pedido": "1018",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-14T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cd2f953904eddc0fd7bf3"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cd2f953904eddc0fd7bf4"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cd2f953904eddc0fd7bf5"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cd2f953904eddc0fd7bf6"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cd2f953904eddc0fd7bf7"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ermenon Jean"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987885100"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbd86"
+  },
+  "id_pedido": "1023",
+  "__v": 0,
+  "comanda": "2877",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "ma",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd87"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd88"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Alddenio Soares"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981618207 //999104244"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbd8e"
+  },
+  "id_pedido": "1024",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd8f"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd90"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd91"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd92"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd93"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbd94"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Odilio"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997739010 // 992014459"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbda2"
+  },
+  "id_pedido": "1030",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbda3"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Joice Cândido"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999289909"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbda7"
+  },
+  "id_pedido": "1035",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa ed inf",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbda8"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "---"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "91135405"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdac"
+  },
+  "id_pedido": "1042",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdad"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdae"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "97493342"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdb4"
+  },
+  "id_pedido": "1061",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdb5"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Klecia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985368924"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdb9"
+  },
+  "id_pedido": "1062",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdba"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdbb"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ellen Lacerda"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "96986612"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdc1"
+  },
+  "id_pedido": "1063",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdc2"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Rafaela Araujo"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "99707833"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdc6"
+  },
+  "id_pedido": "1066",
+  "__v": 0,
+  "comanda": "55",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "44",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "104cm",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdc7"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Rosangela"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985543896"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdcb"
+  },
+  "id_pedido": "1069",
+  "__v": 0,
+  "comanda": "59",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdcc"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdcd"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Juliana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985561540"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdd3"
+  },
+  "id_pedido": "1071",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697ca1b453904eddc0fd74e1"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697ca1b453904eddc0fd74e2"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Marcia Menezes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "991243666"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8165388c6e18f4cbdd8"
+  },
+  "id_pedido": "1072",
+  "__v": 0,
+  "comanda": "63",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça terberim",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8165388c6e18f4cbdd9"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "George"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "981216480"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbddd"
+  },
+  "id_pedido": "1074",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbdde"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbddf"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Raquele"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "92814730"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbde5"
+  },
+  "id_pedido": "1075",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-22T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbde6"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Meara Ribeiro"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999748327"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbdea"
+  },
+  "id_pedido": "1076",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbdeb"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "90cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbdec"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Gabriele"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "989380477"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbdf2"
+  },
+  "id_pedido": "1077",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "XGA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbdf3"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "50",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "98cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbdf4"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Pedro Henrique"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992256729"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbdfa"
+  },
+  "id_pedido": "1078",
+  "__v": 0,
+  "comanda": "69",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "calça terberim",
+      "genero": "uni",
+      "tamanho": "P",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbdfb"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Raquel Carlas"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997110129"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbdff"
+  },
+  "id_pedido": "1080",
+  "__v": 0,
+  "comanda": "73",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe00"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe01"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Anderson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "992473625"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe07"
+  },
+  "id_pedido": "1081",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "aumentar comp 2cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe08"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "aumentar comp 2cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe09"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "70cm // afroxar 2 dedos no elástico",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe0a"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "uni",
+      "tamanho": "pp",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "70cm // afroxar 2 dedos no elástico",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe0b"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Alisson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997934369"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe15"
+  },
+  "id_pedido": "1082",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça terberim",
+      "genero": "fem",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "99cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe16"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Glaucia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987648310"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe1a"
+  },
+  "id_pedido": "1083",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe1b"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe1c"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe1d"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe1e"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe1f"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Alisson Monte"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "992490370"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe2b"
+  },
+  "id_pedido": "1085",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978f3d54d4f21a64106fdbd"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978f3d54d4f21a64106fdbe"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Lucirania"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "91135405 // 92567322"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe30"
+  },
+  "id_pedido": "1086",
+  "__v": 0,
+  "comanda": "82",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe31"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Janaina"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "91124934"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe35"
+  },
+  "id_pedido": "1087",
+  "__v": 0,
+  "comanda": "83",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe36"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe37"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988669617"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe3d"
+  },
+  "id_pedido": "1088",
+  "__v": 0,
+  "comanda": "84",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe3e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Francisco"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988263655"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe42"
+  },
+  "id_pedido": "1089",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "85cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe43"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "85cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe44"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Ana Clara Sabina"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "998036076"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe4a"
+  },
+  "id_pedido": "1090",
+  "__v": 0,
+  "comanda": "90",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe4b"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Claude"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987990755"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe4f"
+  },
+  "id_pedido": "1091",
+  "__v": 0,
+  "comanda": "91",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "92cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe50"
+      }
+    },
+    {
+      "peca": "short terberim",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe51"
+      }
+    },
+    {
+      "peca": "short terberim",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe52"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Fernandes Pontes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987682263"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe5a"
+  },
+  "id_pedido": "1093",
+  "__v": 0,
+  "comanda": "95",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe5b"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe5c"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe5d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Rebeca França"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987519559"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe65"
+  },
+  "id_pedido": "1094",
+  "__v": 0,
+  "comanda": "96",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe66"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Camila Alves"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "991512722"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe6a"
+  },
+  "id_pedido": "1696",
+  "__v": 0,
+  "comanda": "2798",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "MA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe6b"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe6c"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe6d"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "98 cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe6e"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "mas",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe6f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Jane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988969345"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe7b"
+  },
+  "id_pedido": "1905",
+  "__v": 0,
+  "comanda": "2780",
+  "data_criacao": {
+    "$date": "2026-01-12T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "Short helanca",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe7c"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Arnaldo Moneles"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999492590"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe80"
+  },
+  "id_pedido": "1931",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe81"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe82"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Gorete Oliveira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985991605"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe88"
+  },
+  "id_pedido": "1932",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe89"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe8a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Glediane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988840094"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe90"
+  },
+  "id_pedido": "1937",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "mas",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe91"
+      }
+    },
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "comp 39 /// cintura 53",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe92"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tatiana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988127974"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe98"
+  },
+  "id_pedido": "1944",
+  "__v": 0,
+  "comanda": "3002",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "vestido inf/fund I",
+      "genero": "fem",
+      "tamanho": "U",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "2 dedos a + no comprimento",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe99"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Aline Maia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981941717"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbe9d"
+  },
+  "id_pedido": "1946",
+  "__v": 0,
+  "comanda": "8",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe9e"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbe9f"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbea0"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Andmessa"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "981236052"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbea8"
+  },
+  "id_pedido": "1948",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbea9"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeaa"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "102cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeab"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeac"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Cyelen"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988656626"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbeb6"
+  },
+  "id_pedido": "1949",
+  "__v": 0,
+  "comanda": "20",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "99cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeb7"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "97cm // toda no elástico",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeb8"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Jessica"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987736193"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbebe"
+  },
+  "id_pedido": "1950",
+  "__v": 0,
+  "comanda": "22",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbebf"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Irmã Edralda"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996525332"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbec3"
+  },
+  "id_pedido": "1956",
+  "__v": 0,
+  "comanda": "2891",
+  "data_criacao": {
+    "$date": "2026-01-15T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbec4"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Brena Késia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997961506"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbec8"
+  },
+  "id_pedido": "1960",
+  "__v": 0,
+  "comanda": "2908",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "mas",
+      "tamanho": "pa",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbec9"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "ga",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeca"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "ga",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbecb"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "42",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbecc"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbecd"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Marciana Soares"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986189796"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbed9"
+  },
+  "id_pedido": "1963",
+  "__v": 0,
+  "comanda": "2921",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeda"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Erbenia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985731091"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbede"
+  },
+  "id_pedido": "1968",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbedf"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbee0"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "78cm com elástico",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbee1"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "78cm com elástico",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbee2"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Adriana Pessoa"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "985536674"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbeec"
+  },
+  "id_pedido": "1969",
+  "__v": 0,
+  "comanda": "2943",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "ma",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeed"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Magna Ferreira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999551780"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbef1"
+  },
+  "id_pedido": "1970",
+  "__v": 0,
+  "comanda": "2945",
+  "data_criacao": {
+    "$date": "2026-01-17T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbef2"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "987196814"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbef6"
+  },
+  "id_pedido": "1975",
+  "__v": 0,
+  "comanda": "2967",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbef7"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbef8"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Deliane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997990158"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbefe"
+  },
+  "id_pedido": "1977",
+  "__v": 0,
+  "comanda": "2973",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbeff"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf00"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Vivian"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986339583"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf06"
+  },
+  "id_pedido": "1982",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa recreação",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf07"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf08"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Daniella"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "994526551"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf0e"
+  },
+  "id_pedido": "1984",
+  "__v": 0,
+  "comanda": "2991",
+  "data_criacao": {
+    "$date": "2026-01-19T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf0f"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf10"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Rose"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "982121140"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf16"
+  },
+  "id_pedido": "1986",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf17"
+      }
+    },
+    {
+      "peca": "vestido inf/fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "Medidas a parte",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf18"
+      }
+    },
+    {
+      "peca": "vestido inf/fund",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "Medidas a parte",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf19"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Tamyres"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "985047871"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf21"
+  },
+  "id_pedido": "1990",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf22"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Andressa Mendes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "997184228"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf26"
+  },
+  "id_pedido": "1993",
+  "__v": 0,
+  "comanda": "17",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf27"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Viviane Maia"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996091615"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf2b"
+  },
+  "id_pedido": "1995",
+  "__v": 0,
+  "comanda": "21",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf2c"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Helida"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986795344"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf30"
+  },
+  "id_pedido": "1996",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf31"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Rafaela"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988418901"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf35"
+  },
+  "id_pedido": "1998",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-20T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "M. Couto",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "52",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf36"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Welane"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "96597251"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf3a"
+  },
+  "id_pedido": "1999",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf3b"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf3c"
+      }
+    },
+    {
+      "peca": "calça terberim",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf3d"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf3e"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Francisca Maria de Morais"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "988390187"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf48"
+  },
+  "id_pedido": "1046",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf49"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Cliente"
+  ],
+  "status_pedido": "Entregue",
+  "telefones": [
+    "(54) 81165726"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf4d"
+  },
+  "id_pedido": "1105",
+  "__v": 0,
+  "comanda": "TROCA",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf4e"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Nara"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986496480"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf52"
+  },
+  "id_pedido": "1106",
+  "__v": 0,
+  "comanda": "117",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf53"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf54"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Daiane Ribeiro"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996125849"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf5a"
+  },
+  "id_pedido": "1107",
+  "__v": 0,
+  "comanda": "119",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf5b"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "mas",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf5c"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Luciana Ferreira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "996303672"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf62"
+  },
+  "id_pedido": "1108",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e93d4d4f21a64106fc0e"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    " Doroteia Lopes"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    " 989562950"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf67"
+  },
+  "id_pedido": "1045",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf68"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf69"
+      }
+    },
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf6a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Fernanda"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "99284540"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf72"
+  },
+  "id_pedido": "1095",
+  "__v": 0,
+  "comanda": "99",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "S. Bernardo",
+  "itens": [
+    {
+      "peca": "short saia helanca",
+      "genero": "fem",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "diminuir 1cm de comp do short e da saia 29cm",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf73"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "Isabele Timbó"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "96356929"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf77"
+  },
+  "id_pedido": "1096",
+  "__v": 0,
+  "comanda": "101",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf78"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Mayara Hellem"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "988322940"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf7c"
+  },
+  "id_pedido": "1097",
+  "__v": 0,
+  "comanda": "104",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Frei",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "ma",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf7d"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Mercedes ???"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "999820578"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf81"
+  },
+  "id_pedido": "1100",
+  "__v": 0,
+  "comanda": "107",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf82"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf83"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Adriana"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "986820928"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf89"
+  },
+  "id_pedido": "1103",
+  "__v": 0,
+  "comanda": "",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "Recanto S.",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "pa",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf8a"
+      }
+    }
+  ],
+  "pago": false,
+  "responsaveis": [
+    "edson"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "987371664"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6978e8175388c6e18f4cbf8e"
+  },
+  "id_pedido": "1104",
+  "__v": 0,
+  "comanda": "TROCA",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "datas_contato": [],
+  "escola": "F. Saber",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "mas",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "6978e8175388c6e18f4cbf8f"
+      }
+    }
+  ],
+  "pago": true,
+  "responsaveis": [
+    "Carla Raiane Vieira"
+  ],
+  "status_pedido": "Pendente",
+  "telefones": [
+    "88064759"
+  ]
+},
+{
+  "_id": {
+    "$oid": "697a33f46fb5df21c14c01c1"
+  },
+  "id_pedido": "1114",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Isla"
+  ],
+  "telefones": [
+    "(85) 9.8522-2296"
+  ],
+  "pago": true,
+  "comanda": "0132",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a33f46fb5df21c14c01c2"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a33f46fb5df21c14c01c3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a34716fb5df21c14c0256"
+  },
+  "id_pedido": "1112",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Rebeca França"
+  ],
+  "telefones": [
+    "(85) 9.8751-9559"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a34716fb5df21c14c0257"
+      }
+    },
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a34716fb5df21c14c0258"
+      }
+    },
+    {
+      "peca": "calça terb",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a34716fb5df21c14c0259"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a34d56fb5df21c14c02ef"
+  },
+  "id_pedido": "1113",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [],
+  "telefones": [
+    "(85) 9.8102-4048"
+  ],
+  "pago": true,
+  "comanda": "0131",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça terbrim",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a34d56fb5df21c14c02f0"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a34d56fb5df21c14c02f1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a35226fb5df21c14c0389"
+  },
+  "id_pedido": "1111",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Clarissa"
+  ],
+  "telefones": [
+    "(85) 9.8538-0008"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 2,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a35226fb5df21c14c038a"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a35226fb5df21c14c038b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a4fd08eef6c4cad3c41a9"
+  },
+  "id_pedido": "1048",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "RL"
+  ],
+  "telefones": [
+    "(85) 9.9715-1285"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Entregue",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a50bb8eef6c4cad3c42ea"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a50bb8eef6c4cad3c42eb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a508d8eef6c4cad3c4247"
+  },
+  "id_pedido": "1109",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-27T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Thais"
+  ],
+  "telefones": [
+    "(11) 9.8030-7789"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "94cm",
+      "_id": {
+        "$oid": "697a50cd8eef6c4cad3c438e"
+      }
+    },
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a50cd8eef6c4cad3c438f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a511d8eef6c4cad3c442f"
+  },
+  "id_pedido": "1060",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Marlim Proijo"
+  ],
+  "telefones": [
+    "(85) 9.9857-4191"
+  ],
+  "pago": true,
+  "comanda": "0051",
+  "datas_contato": [],
+  "status_pedido": "Entregue",
+  "itens": [
+    {
+      "peca": "calça terbrim",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a511d8eef6c4cad3c4430"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a518b8eef6c4cad3c44cf"
+  },
+  "id_pedido": "1051",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Elder Sampaio"
+  ],
+  "telefones": [
+    "(85) 9.9134-0614"
+  ],
+  "pago": true,
+  "comanda": "0039",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short saia helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a518b8eef6c4cad3c44d0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a51da8eef6c4cad3c4570"
+  },
+  "id_pedido": "1036",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Lilia Farias"
+  ],
+  "telefones": [
+    "(85) 9.9945-106"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "vestido ed inf/fund",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 3,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a51da8eef6c4cad3c4571"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a53498eef6c4cad3c46b4"
+  },
+  "id_pedido": "1053",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Josi"
+  ],
+  "telefones": [
+    "(85) 9.9619-3526"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a53498eef6c4cad3c46b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a54a68eef6c4cad3c4808"
+  },
+  "id_pedido": "1895",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-09T00:00:00.000Z"
+  },
+  "responsaveis": [],
+  "telefones": [
+    "(85) 9.9161-6143"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a54bf8eef6c4cad3c494f"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a54bf8eef6c4cad3c4950"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a55278eef6c4cad3c49f6"
+  },
+  "id_pedido": "1054",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Deisiane"
+  ],
+  "telefones": [
+    "(85) 9.8751-5289"
+  ],
+  "pago": true,
+  "comanda": "0041",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "18",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a55278eef6c4cad3c49f7"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "mas",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a55278eef6c4cad3c49f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a55918eef6c4cad3c4a9e"
+  },
+  "id_pedido": "1699",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-13T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Rozeli"
+  ],
+  "telefones": [
+    "(85) 9.9234-0890"
+  ],
+  "pago": true,
+  "comanda": "2809",
+  "datas_contato": [],
+  "status_pedido": "Entregue",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a55918eef6c4cad3c4a9f"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a55918eef6c4cad3c4aa0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a561e8eef6c4cad3c4bf1"
+  },
+  "id_pedido": "1989",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Arnaldo"
+  ],
+  "telefones": [
+    "(85) 9.8752-1444"
+  ],
+  "pago": true,
+  "comanda": "0035",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a561e8eef6c4cad3c4bf2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a56758eef6c4cad3c4c9b"
+  },
+  "id_pedido": "1059",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Fabiana"
+  ],
+  "telefones": [
+    "(85) 9.8647-5163"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a56758eef6c4cad3c4c9c"
+      }
+    },
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a56758eef6c4cad3c4c9d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a56c18eef6c4cad3c4d48"
+  },
+  "id_pedido": "1041",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Jhony"
+  ],
+  "telefones": [
+    "(85) 9.9256-7322"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a56c18eef6c4cad3c4d49"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697a579f8eef6c4cad3c4ea3"
+  },
+  "id_pedido": "1098",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Laura Brito"
+  ],
+  "telefones": [
+    "(85) 9.8890-9876"
+  ],
+  "pago": true,
+  "comanda": "TROC",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "vestido ed inf/fund",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697a579f8eef6c4cad3c4ea4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b90d68eab622dceb04c3d"
+  },
+  "id_pedido": "1121",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Vitoria"
+  ],
+  "telefones": [
+    "(85) 9.8909-6877"
+  ],
+  "pago": true,
+  "comanda": "0148",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa berçario",
+      "genero": "uni",
+      "tamanho": "02",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b90d68eab622dceb04c3e"
+      }
+    },
+    {
+      "peca": "short berçario",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b90d68eab622dceb04c3f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b91b18eab622dceb04cee"
+  },
+  "id_pedido": "1117",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Nivaldo"
+  ],
+  "telefones": [
+    "(85) 9.8902-1645"
+  ],
+  "pago": true,
+  "comanda": "0138",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b91b18eab622dceb04cef"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b928c8eab622dceb04d9f"
+  },
+  "id_pedido": "1116",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Eurides Alres"
+  ],
+  "telefones": [
+    "(85) 9.8222-5583"
+  ],
+  "pago": true,
+  "comanda": "0136",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b928c8eab622dceb04da0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b92c98eab622dceb04e51"
+  },
+  "id_pedido": "1118",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Valdenira"
+  ],
+  "telefones": [
+    "(85) 9.2773-342"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Entregue",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b92c98eab622dceb04e52"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b93118eab622dceb04f04"
+  },
+  "id_pedido": "1119",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Rafaela"
+  ],
+  "telefones": [
+    "(85) 9.8841-8901"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "14",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b93118eab622dceb04f05"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b936b8eab622dceb04fb8"
+  },
+  "id_pedido": "1120",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "pedo Henrique"
+  ],
+  "telefones": [
+    "(85) 9.9870-5538"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa recreação",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b936b8eab622dceb04fb9"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "fem",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b936b8eab622dceb04fba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b99828eab622dceb05077"
+  },
+  "id_pedido": "1122",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-29T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Glaudecy Pinto"
+  ],
+  "telefones": [
+    "(85) 9.8167-0376"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Entregue",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 2,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b99828eab622dceb05078"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9a2c8eab622dceb051e2"
+  },
+  "id_pedido": "1115",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-28T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Bruna"
+  ],
+  "telefones": [
+    "(85) 9.7141-738"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "16",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9a2c8eab622dceb051e3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9b098eab622dceb0540c"
+  },
+  "id_pedido": "1052",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Patrícia Maia"
+  ],
+  "telefones": [
+    "(85) 9.9214-4270"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fund",
+      "genero": "uni",
+      "tamanho": "MA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9b098eab622dceb0540d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9b798eab622dceb054c6"
+  },
+  "id_pedido": "1040",
+  "escola": "M. Couto",
+  "data_criacao": {
+    "$date": "2026-01-23T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Camila Melo"
+  ],
+  "telefones": [
+    "(85) 9.9061-972"
+  ],
+  "pago": true,
+  "comanda": "2674",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa fundamental",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 3,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9b798eab622dceb054c7"
+      }
+    },
+    {
+      "peca": "calça helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 2,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9b798eab622dceb054c8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9bc18eab622dceb05583"
+  },
+  "id_pedido": "1056",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Maria Helena",
+    "Kelly Fiusa"
+  ],
+  "telefones": [
+    "(85) 9.8942-8163"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "PA",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9bc18eab622dceb05584"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9c2a8eab622dceb05640"
+  },
+  "id_pedido": "1043",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-24T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Dª Dina"
+  ],
+  "telefones": [],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça terbrim",
+      "genero": "mas",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9c2a8eab622dceb05641"
+      }
+    },
+    {
+      "peca": "short saia",
+      "genero": "fem",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9c2a8eab622dceb05642"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 2,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9c2a8eab622dceb05643"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9cbd8eab622dceb05702"
+  },
+  "id_pedido": "1961",
+  "escola": "Recanto S.",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Georana"
+  ],
+  "telefones": [
+    "(85) 9.8942-0576"
+  ],
+  "pago": true,
+  "comanda": "2910",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "10",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9cbd8eab622dceb05703"
+      }
+    },
+    {
+      "peca": "calça terbrim",
+      "genero": "fem",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "Comp 89, aumentar largura (perna)",
+      "_id": {
+        "$oid": "697b9cbd8eab622dceb05704"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9d498eab622dceb05884"
+  },
+  "id_pedido": "1101",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Luis Bessa"
+  ],
+  "telefones": [
+    "(85) 9.9928-2153"
+  ],
+  "pago": true,
+  "comanda": "0115",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "short saia helanca",
+      "genero": "fem",
+      "tamanho": "06",
+      "quantidade": 2,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9d498eab622dceb05885"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9d978eab622dceb05a07"
+  },
+  "id_pedido": "1102",
+  "escola": "S. Bernardo",
+  "data_criacao": {
+    "$date": "2026-01-26T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Raquel Holanda"
+  ],
+  "telefones": [
+    "(85) 9.9944-2901"
+  ],
+  "pago": true,
+  "comanda": "TROC",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "comp igual de 8 anos",
+      "_id": {
+        "$oid": "697b9d978eab622dceb05a08"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697b9dec8eab622dceb05acb"
+  },
+  "id_pedido": "2000",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-21T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Elaine"
+  ],
+  "telefones": [
+    "(85) 9.9813-6113"
+  ],
+  "pago": true,
+  "comanda": "0036",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "moletom",
+      "genero": "uni",
+      "tamanho": "08",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697b9dec8eab622dceb05acc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697cc0ea53904eddc0fd78b7"
+  },
+  "id_pedido": "1123",
+  "escola": "F. Saber",
+  "data_criacao": {
+    "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Marilene"
+  ],
+  "telefones": [
+    "(85) 9.8702-3711"
+  ],
+  "pago": false,
+  "comanda": "",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa padrão",
+      "genero": "mas",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cc0ea53904eddc0fd78b8"
+      }
+    },
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cc0ea53904eddc0fd78b9"
+      }
+    },
+    {
+      "peca": "short helanca",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cc0ea53904eddc0fd78ba"
+      }
+    },
+    {
+      "peca": "short terbrim",
+      "genero": "uni",
+      "tamanho": "06",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697cc0ea53904eddc0fd78bb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697ccd4653904eddc0fd7b18"
+  },
+  "id_pedido": "1124",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-30T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Patricia"
+  ],
+  "telefones": [
+    "(85) 9.9112-5376"
+  ],
+  "pago": true,
+  "comanda": "0154",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "mas",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697ccd4653904eddc0fd7b19"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697df0effdd2bbb4ddc450c6"
+  },
+  "id_pedido": "1126",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-31T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Adriana Pessoa"
+  ],
+  "telefones": [
+    "(85) 9.8553-6674"
+  ],
+  "pago": true,
+  "comanda": "0157",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça terbrim",
+      "genero": "uni",
+      "tamanho": "12",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "71cm",
+      "_id": {
+        "$oid": "697df0effdd2bbb4ddc450c7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697df681fdd2bbb4ddc4526c"
+  },
+  "id_pedido": "1926",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-16T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Olímpia"
+  ],
+  "telefones": [
+    "(85) 9.8847-6434"
+  ],
+  "pago": true,
+  "comanda": "2913",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "calça helanca",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "102cm",
+      "_id": {
+        "$oid": "697df681fdd2bbb4ddc4526d"
+      }
+    },
+    {
+      "peca": "calça terbrim",
+      "genero": "fem",
+      "tamanho": "40",
+      "quantidade": 1,
+      "status_producao": "Pronta",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697df681fdd2bbb4ddc4526e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "697e08b4fdd2bbb4ddc4533f"
+  },
+  "id_pedido": "1127",
+  "escola": "Frei",
+  "data_criacao": {
+    "$date": "2026-01-31T00:00:00.000Z"
+  },
+  "responsaveis": [
+    "Amanda Braga"
+  ],
+  "telefones": [
+    "(85) 9.9173-8189"
+  ],
+  "pago": true,
+  "comanda": "0160",
+  "datas_contato": [],
+  "status_pedido": "Pendente",
+  "itens": [
+    {
+      "peca": "blusa ed fis",
+      "genero": "uni",
+      "tamanho": "04",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697e08b4fdd2bbb4ddc45340"
+      }
+    },
+    {
+      "peca": "calça terbrim",
+      "genero": "uni",
+      "tamanho": "p",
+      "quantidade": 1,
+      "status_producao": "Aguardando",
+      "observacoes": "",
+      "_id": {
+        "$oid": "697e08b4fdd2bbb4ddc45341"
+      }
+    }
+  ],
+  "__v": 0
+}]
